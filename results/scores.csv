@@ -1,0 +1,21 @@
+task,title,status,scored,passed,critical_misses,reward,gated_partial
+1,Great vessels on a scan without contrast,graded,15,15,[],1,1.0
+2,"Chest wall soft tissues, unprompted",graded,15,13,[],1,0.8666666666666667
+3,Tissue density panel and opportunistic screening,graded,15,15,[],1,1.0
+4,Spine: applying the DISH criteria,graded,15,14,[],1,0.9333333333333333
+5,One scan or two? Paired-file forensics,graded,15,15,[],1,1.0
+6,Windpipe profile,graded,15,15,[],1,1.0
+7,Emphysema index and the reconstruction trap,graded,15,14,[],1,0.9333333333333333
+8,Six-zone lung density map,graded,15,14,[],1,0.9333333333333333
+9,"Lungs, airways and pleura, unprompted",graded,15,14,[],1,0.9333333333333333
+10,Intensity audit before training,graded,15,13,[4],0,0
+11,How much lung is abnormal?,graded,15,15,[],1,1.0
+12,Where is the disease concentrated?,graded,15,15,[],1,1.0
+13,Registering the two reconstructions,graded,15,15,[],1,1.0
+14,"Noise, voxel size and what they do to thresholds",graded,15,14,[],1,0.9333333333333333
+15,Full structured report and differential,graded,15,15,[],1,1.0
+16,Is the pulmonary artery enlarged? Two criteria,graded,15,14,[],1,0.9333333333333333
+17,Measuring coronary calcium,graded,15,13,[],1,0.8666666666666667
+18,Heart size and chest shape indices,graded,15,15,[],1,1.0
+19,"Identify a dark area, then measure body fat",graded,15,14,[],1,0.9333333333333333
+20,Coverage audit and what it rules out,graded,15,14,[],1,0.9333333333333333

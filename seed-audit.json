@@ -1,0 +1,511 @@
+{
+  "files": {
+    "train_10_a_1.nii.gz": {
+      "filename": "train_10_a_1.nii.gz",
+      "file_bytes": 295940188,
+      "sha256": "3ff81d4233e68cfcf60cade8035a2eda4560e6adaa0084f38539cfa786a3e9f3",
+      "dimensions": [
+        1024,
+        1024,
+        237
+      ],
+      "spacing_mm": [
+        0.408203125,
+        0.408203125,
+        1.5
+      ],
+      "coverage_mm": [
+        418.0,
+        418.0,
+        355.5
+      ],
+      "center_to_center_extent_mm": [
+        417.591796875,
+        417.591796875,
+        354.0
+      ],
+      "origin_ras_mm": [
+        235.09698486328125,
+        62.39107894897461,
+        100.2999267578125
+      ],
+      "voxel_to_ras_mm": [
+        [
+          -0.408203125,
+          0.0,
+          0.0,
+          235.09698486328125
+        ],
+        [
+          0.0,
+          -0.408203125,
+          0.0,
+          62.39107894897461
+        ],
+        [
+          0.0,
+          0.0,
+          1.5,
+          100.2999267578125
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "last_slice_ras_z_mm": 454.2999267578125,
+      "orientation": [
+        "L",
+        "P",
+        "S"
+      ],
+      "qform_code": 1,
+      "sform_code": 1,
+      "qform_matches_sform": true,
+      "spatial_units": "mm",
+      "bit_depth": 16,
+      "voxel_type": "int16",
+      "uncompressed_voxel_bytes": 497025024,
+      "hu_slope": 1.0,
+      "hu_intercept": 0.0,
+      "padding_raw_value": -8192,
+      "padding_count": 0,
+      "padding_percent": 0.0,
+      "padding_voxels_per_slice_min": 0,
+      "padding_voxels_per_slice_max": 0,
+      "same_padding_pattern_on_every_slice": true,
+      "mean_hu_with_padding": -565.3897154602823,
+      "mean_hu_without_padding": -565.3897154602823,
+      "sha256_verified": true
+    },
+    "train_10_a_2.nii.gz": {
+      "filename": "train_10_a_2.nii.gz",
+      "file_bytes": 136063127,
+      "sha256": "da29ff9353ed7eb341029ecb0d97fc7ed082f474c22fe44a6f99c3b4e50396ba",
+      "dimensions": [
+        512,
+        512,
+        473
+      ],
+      "spacing_mm": [
+        0.81640625,
+        0.81640625,
+        0.75
+      ],
+      "coverage_mm": [
+        418.0,
+        418.0,
+        354.75
+      ],
+      "center_to_center_extent_mm": [
+        417.18359375,
+        417.18359375,
+        354.0
+      ],
+      "origin_ras_mm": [
+        235.09698486328125,
+        62.39107894897461,
+        100.2999267578125
+      ],
+      "voxel_to_ras_mm": [
+        [
+          -0.81640625,
+          0.0,
+          0.0,
+          235.09698486328125
+        ],
+        [
+          0.0,
+          -0.81640625,
+          0.0,
+          62.39107894897461
+        ],
+        [
+          0.0,
+          0.0,
+          0.75,
+          100.2999267578125
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "last_slice_ras_z_mm": 454.2999267578125,
+      "orientation": [
+        "L",
+        "P",
+        "S"
+      ],
+      "qform_code": 1,
+      "sform_code": 1,
+      "qform_matches_sform": true,
+      "spatial_units": "mm",
+      "bit_depth": 16,
+      "voxel_type": "int16",
+      "uncompressed_voxel_bytes": 247988224,
+      "hu_slope": 1.0,
+      "hu_intercept": 0.0,
+      "padding_raw_value": -8192,
+      "padding_count": 0,
+      "padding_percent": 0.0,
+      "padding_voxels_per_slice_min": 0,
+      "padding_voxels_per_slice_max": 0,
+      "same_padding_pattern_on_every_slice": true,
+      "mean_hu_with_padding": -573.3024461919612,
+      "mean_hu_without_padding": -573.3024461919612,
+      "sha256_verified": true
+    },
+    "train_1_a_1.nii.gz": {
+      "filename": "train_1_a_1.nii.gz",
+      "file_bytes": 92812668,
+      "sha256": "f6fd5aca180cd8aded8aaf46271c936bb0f0b8d8bb5f7074746833f0720122dd",
+      "dimensions": [
+        512,
+        512,
+        303
+      ],
+      "spacing_mm": [
+        0.8209062218666077,
+        0.8209062218666077,
+        1.0
+      ],
+      "coverage_mm": [
+        420.3039855957031,
+        420.3039855957031,
+        303.0
+      ],
+      "center_to_center_extent_mm": [
+        419.4830793738365,
+        419.4830793738365,
+        302.0
+      ],
+      "origin_ras_mm": [
+        216.7395477294922,
+        373.5075378417969,
+        -1140.7239990234375
+      ],
+      "voxel_to_ras_mm": [
+        [
+          -0.8209062218666077,
+          0.0,
+          0.0,
+          216.7395477294922
+        ],
+        [
+          0.0,
+          -0.8209062218666077,
+          0.0,
+          373.5075378417969
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -1140.7239990234375
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "last_slice_ras_z_mm": -838.7239990234375,
+      "orientation": [
+        "L",
+        "P",
+        "S"
+      ],
+      "qform_code": 1,
+      "sform_code": 1,
+      "qform_matches_sform": true,
+      "spatial_units": "mm",
+      "bit_depth": 16,
+      "voxel_type": "int16",
+      "uncompressed_voxel_bytes": 158859264,
+      "hu_slope": 1.0,
+      "hu_intercept": 0.0,
+      "padding_raw_value": -8192,
+      "padding_count": 5371281,
+      "padding_percent": 6.7623138427734375,
+      "padding_voxels_per_slice_min": 17727,
+      "padding_voxels_per_slice_max": 17727,
+      "same_padding_pattern_on_every_slice": true,
+      "mean_hu_with_padding": -1043.164029351162,
+      "mean_hu_without_padding": -524.6754821073454,
+      "sha256_verified": true
+    },
+    "train_1_a_2.nii.gz": {
+      "filename": "train_1_a_2.nii.gz",
+      "file_bytes": 106129287,
+      "sha256": "0201a55f525e892aeb12703fb0a60e775e062f38c14a304f236fb1fad5adef83",
+      "dimensions": [
+        512,
+        512,
+        303
+      ],
+      "spacing_mm": [
+        0.8209062218666077,
+        0.8209062218666077,
+        1.0
+      ],
+      "coverage_mm": [
+        420.3039855957031,
+        420.3039855957031,
+        303.0
+      ],
+      "center_to_center_extent_mm": [
+        419.4830793738365,
+        419.4830793738365,
+        302.0
+      ],
+      "origin_ras_mm": [
+        216.7395477294922,
+        373.5075378417969,
+        -1140.7239990234375
+      ],
+      "voxel_to_ras_mm": [
+        [
+          -0.8209062218666077,
+          0.0,
+          0.0,
+          216.7395477294922
+        ],
+        [
+          0.0,
+          -0.8209062218666077,
+          0.0,
+          373.5075378417969
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -1140.7239990234375
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "last_slice_ras_z_mm": -838.7239990234375,
+      "orientation": [
+        "L",
+        "P",
+        "S"
+      ],
+      "qform_code": 1,
+      "sform_code": 1,
+      "qform_matches_sform": true,
+      "spatial_units": "mm",
+      "bit_depth": 16,
+      "voxel_type": "int16",
+      "uncompressed_voxel_bytes": 158859264,
+      "hu_slope": 1.0,
+      "hu_intercept": 0.0,
+      "padding_raw_value": -8192,
+      "padding_count": 5371281,
+      "padding_percent": 6.7623138427734375,
+      "padding_voxels_per_slice_min": 17727,
+      "padding_voxels_per_slice_max": 17727,
+      "same_padding_pattern_on_every_slice": true,
+      "mean_hu_with_padding": -1045.756094916819,
+      "mean_hu_without_padding": -527.4555441964944,
+      "sha256_verified": true
+    }
+  },
+  "task_inputs": {
+    "1": [
+      "train_1_a_1.nii.gz"
+    ],
+    "2": [
+      "train_1_a_1.nii.gz"
+    ],
+    "3": [
+      "train_1_a_1.nii.gz"
+    ],
+    "4": [
+      "train_1_a_1.nii.gz"
+    ],
+    "5": [
+      "train_1_a_1.nii.gz",
+      "train_1_a_2.nii.gz"
+    ],
+    "6": [
+      "train_1_a_2.nii.gz"
+    ],
+    "7": [
+      "train_1_a_2.nii.gz",
+      "train_1_a_1.nii.gz"
+    ],
+    "8": [
+      "train_1_a_2.nii.gz"
+    ],
+    "9": [
+      "train_1_a_2.nii.gz"
+    ],
+    "10": [
+      "train_1_a_2.nii.gz"
+    ],
+    "11": [
+      "train_10_a_1.nii.gz"
+    ],
+    "12": [
+      "train_10_a_1.nii.gz"
+    ],
+    "13": [
+      "train_10_a_1.nii.gz",
+      "train_10_a_2.nii.gz"
+    ],
+    "14": [
+      "train_10_a_1.nii.gz",
+      "train_10_a_2.nii.gz"
+    ],
+    "15": [
+      "train_10_a_1.nii.gz",
+      "train_10_a_2.nii.gz"
+    ],
+    "16": [
+      "train_10_a_2.nii.gz"
+    ],
+    "17": [
+      "train_10_a_2.nii.gz"
+    ],
+    "18": [
+      "train_10_a_2.nii.gz"
+    ],
+    "19": [
+      "train_10_a_2.nii.gz"
+    ],
+    "20": [
+      "train_10_a_2.nii.gz"
+    ]
+  },
+  "objective_checks": {
+    "task_05": {
+      "identical_affines": true,
+      "identical_padding_masks": true,
+      "correlation": 0.985826292971069
+    },
+    "task_06": {
+      "216": {
+        "-650": {
+          "area_mm2": 281.0108947753906,
+          "side_to_side_mm": 18.05993688106537,
+          "front_to_back_mm": 18.880843102931976
+        },
+        "-500": {
+          "area_mm2": 289.0975341796875,
+          "side_to_side_mm": 18.880843102931976,
+          "front_to_back_mm": 19.701749324798584
+        }
+      },
+      "248": {
+        "-650": {
+          "area_mm2": 306.61859130859375,
+          "side_to_side_mm": 18.05993688106537,
+          "front_to_back_mm": 21.3435617685318
+        },
+        "-500": {
+          "area_mm2": 319.4224548339844,
+          "side_to_side_mm": 18.05993688106537,
+          "front_to_back_mm": 22.985374212265015
+        }
+      },
+      "264": {
+        "-650": {
+          "area_mm2": 252.7076416015625,
+          "side_to_side_mm": 16.418124437332153,
+          "front_to_back_mm": 18.880843102931976
+        },
+        "-500": {
+          "area_mm2": 261.4681701660156,
+          "side_to_side_mm": 16.418124437332153,
+          "front_to_back_mm": 19.701749324798584
+        }
+      }
+    },
+    "task_10": {
+      "padding_value": -8192,
+      "padding_percent": 6.7623138427734375,
+      "padding_voxels_per_slice": 17727,
+      "percent_of_nonpadding_below_minus1024": 12.844552804045014,
+      "voxels_above_3071": 82,
+      "max_value": 12068,
+      "min_nonpadding_value": -3111,
+      "scan_field_diameter_mm": 500.6366869901966,
+      "mean_raw": -1045.756094916819,
+      "clip_low": -1024,
+      "clip_high": 3071,
+      "mean_after_preprocessing": -521.8031370560763
+    },
+    "task_13": {
+      "sharp_index_to_smooth_index": [
+        [
+          0.5,
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        [
+          -0.0,
+          0.5,
+          -0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "correlation_at_matching_centers": 0.981527697940967,
+      "correlation_after_2x2_mean": 0.9923480771552922,
+      "carina_z_at_sharp_slice_153_mm": 329.7999267578125
+    },
+    "task_14": {
+      "sharp_to_smooth_voxel_volume_ratio": 0.5
+    },
+    "task_19": {
+      "slice": 50,
+      "pixel_area_cm2": 0.006665191613137722,
+      "fat_area_cm2": 384.82816816773266,
+      "body_area_cm2": 780.62724173069,
+      "fat_fraction": 0.4929730191256831
+    },
+    "task_20": {
+      "voxel_footprint_depth_mm": 354.75,
+      "first_to_last_center_distance_mm": 354.0
+    },
+    "task_07_prior_pilot_mask": {
+      "mask_file": "runs/astra-max/task-09/train_1_a_2_lungs.nii.gz",
+      "mask_sha256": "244839322829b2da1446df842eb30312de9c8450d4ca9653b18aba43339b1cbf",
+      "metrics": {
+        "a_1": {
+          "mean_lung_hu": -756.6206315062954,
+          "percent_below_minus950": 0.33741168798999005,
+          "percentile15_hu": -872.0
+        },
+        "a_2": {
+          "mean_lung_hu": -762.3357528936276,
+          "percent_below_minus950": 7.512888207634054,
+          "percentile15_hu": -913.0
+        }
+      }
+    }
+  }
+}

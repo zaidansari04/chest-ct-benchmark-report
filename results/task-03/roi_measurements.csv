@@ -1,0 +1,211 @@
+tissue,site,group_center_slice,slice_z,source_x,source_y,radius_x_px,radius_y_px,pixels,area_mm2,mean_HU,pixel_SD_HU,role
+Liver,right anterior,35,33,164,193,12,12,441,297.184,59.56236,31.2645,mean
+Liver,right anterior,35,34,164,193,12,12,441,297.184,58.11565,30.8483,mean
+Liver,right anterior,35,35,164,193,12,12,441,297.184,59.19274,31.1852,mean
+Liver,right anterior,35,36,164,193,12,12,441,297.184,59.81859,31.8111,mean
+Liver,right anterior,35,37,164,193,12,12,441,297.184,60.89569,32.1611,mean
+Liver,right posterior,35,33,142,302,12,12,441,297.184,56.4898,41.5347,mean
+Liver,right posterior,35,34,142,302,12,12,441,297.184,56.58503,44.1625,mean
+Liver,right posterior,35,35,142,302,12,12,441,297.184,58.61678,41.817,mean
+Liver,right posterior,35,36,142,302,12,12,441,297.184,56.75737,38.7452,mean
+Liver,right posterior,35,37,142,302,12,12,441,297.184,56.8254,35.8706,mean
+Liver,left lobe,35,33,247,201,12,12,441,297.184,59.18821,34.6993,mean
+Liver,left lobe,35,34,247,201,12,12,441,297.184,62.55102,34.3743,mean
+Liver,left lobe,35,35,247,201,12,12,441,297.184,60.79819,33.4592,mean
+Liver,left lobe,35,36,247,201,12,12,441,297.184,58.88662,35.9374,mean
+Liver,left lobe,35,37,247,201,12,12,441,297.184,60.21088,33.6308,mean
+Liver,right anterior,50,48,143,212,12,12,441,297.184,59.97732,32.9504,mean
+Liver,right anterior,50,49,143,212,12,12,441,297.184,61.78912,33.7242,mean
+Liver,right anterior,50,50,143,212,12,12,441,297.184,62.16553,36.0073,mean
+Liver,right anterior,50,51,143,212,12,12,441,297.184,62.1746,33.2079,mean
+Liver,right anterior,50,52,143,212,12,12,441,297.184,60.77778,31.8392,mean
+Liver,right posterior,50,48,142,302,12,12,441,297.184,58.26531,35.7816,mean
+Liver,right posterior,50,49,142,302,12,12,441,297.184,61.82086,38.287,mean
+Liver,right posterior,50,50,142,302,12,12,441,297.184,62.09751,38.1213,mean
+Liver,right posterior,50,51,142,302,12,12,441,297.184,61.98639,36.6388,mean
+Liver,right posterior,50,52,142,302,12,12,441,297.184,61.50113,37.1223,mean
+Liver,left lobe,50,48,238,185,12,12,441,297.184,61.51701,33.5427,mean
+Liver,left lobe,50,49,238,185,12,12,441,297.184,60.50794,30.8377,mean
+Liver,left lobe,50,50,238,185,12,12,441,297.184,60.5805,32.1026,mean
+Liver,left lobe,50,51,238,185,12,12,441,297.184,60.61451,32.6933,mean
+Liver,left lobe,50,52,238,185,12,12,441,297.184,61.06349,36.2823,mean
+Liver,right anterior,65,63,139,222,12,12,441,297.184,61.41043,31.2492,mean
+Liver,right anterior,65,64,139,222,12,12,441,297.184,60.14059,31.1235,mean
+Liver,right anterior,65,65,139,222,12,12,441,297.184,59.52381,31.0746,mean
+Liver,right anterior,65,66,139,222,12,12,441,297.184,58.26304,31.7835,mean
+Liver,right anterior,65,67,139,222,12,12,441,297.184,57.3356,32.1524,mean
+Liver,right posterior,65,63,143,283,12,12,441,297.184,59.64172,36.3285,mean
+Liver,right posterior,65,64,143,283,12,12,441,297.184,59.71882,33.0201,mean
+Liver,right posterior,65,65,143,283,12,12,441,297.184,59.21088,33.3341,mean
+Liver,right posterior,65,66,143,283,12,12,441,297.184,58.25624,33.7241,mean
+Liver,right posterior,65,67,143,283,12,12,441,297.184,60.22676,33.9665,mean
+Liver,left lobe,65,63,249,193,12,12,441,297.184,62.68707,33.3611,mean
+Liver,left lobe,65,64,249,193,12,12,441,297.184,62.46939,30.6671,mean
+Liver,left lobe,65,65,249,193,12,12,441,297.184,60.53288,29.401,mean
+Liver,left lobe,65,66,249,193,12,12,441,297.184,60.69388,31.2498,mean
+Liver,left lobe,65,67,249,193,12,12,441,297.184,61.44671,30.0357,mean
+Spleen,parenchyma,35,33,390,321,14,14,613,413.093,54.37684,31.9427,mean
+Spleen,parenchyma,35,34,390,321,14,14,613,413.093,54.03263,34.2759,mean
+Spleen,parenchyma,35,35,390,321,14,14,613,413.093,54.22023,34.7026,mean
+Spleen,parenchyma,35,36,390,321,14,14,613,413.093,54.98369,35.309,mean
+Spleen,parenchyma,35,37,390,321,14,14,613,413.093,53.63622,35.9196,mean
+Spleen,parenchyma,50,48,382,314,14,14,613,413.093,51.91354,32.4498,mean
+Spleen,parenchyma,50,49,382,314,14,14,613,413.093,51.77488,36.2007,mean
+Spleen,parenchyma,50,50,382,314,14,14,613,413.093,52.38336,35.8912,mean
+Spleen,parenchyma,50,51,382,314,14,14,613,413.093,51.89233,32.5473,mean
+Spleen,parenchyma,50,52,382,314,14,14,613,413.093,50.75367,33.1319,mean
+Spleen,parenchyma,65,63,368,312,14,14,613,413.093,52.00489,36.7236,mean
+Spleen,parenchyma,65,64,368,312,14,14,613,413.093,51.99021,33.8048,mean
+Spleen,parenchyma,65,65,368,312,14,14,613,413.093,49.8907,33.7775,mean
+Spleen,parenchyma,65,66,368,312,14,14,613,413.093,50.18923,31.3882,mean
+Spleen,parenchyma,65,67,368,312,14,14,613,413.093,51.66232,33.4364,mean
+Back muscle,right paraspinal,35,33,222,384,8,8,197,132.756,51.75127,35.937,mean
+Back muscle,right paraspinal,35,34,222,384,8,8,197,132.756,45.11168,38.6553,mean
+Back muscle,right paraspinal,35,35,222,384,8,8,197,132.756,41.13198,37.3078,mean
+Back muscle,right paraspinal,35,36,222,384,8,8,197,132.756,45.15736,34.1127,mean
+Back muscle,right paraspinal,35,37,222,384,8,8,197,132.756,44.06599,35.1038,mean
+Back muscle,left paraspinal,35,33,298,383,8,8,197,132.756,47.86802,35.5846,mean
+Back muscle,left paraspinal,35,34,298,383,8,8,197,132.756,47.46193,40.3417,mean
+Back muscle,left paraspinal,35,35,298,383,8,8,197,132.756,47.99492,38.1713,mean
+Back muscle,left paraspinal,35,36,298,383,8,8,197,132.756,48.86294,37.1657,mean
+Back muscle,left paraspinal,35,37,298,383,8,8,197,132.756,46.54822,35.9783,mean
+Back muscle,right paraspinal,50,48,221,386,8,8,197,132.756,45.35025,41.0641,mean
+Back muscle,right paraspinal,50,49,221,386,8,8,197,132.756,48.88832,35.8943,mean
+Back muscle,right paraspinal,50,50,221,386,8,8,197,132.756,49.35025,28.7648,mean
+Back muscle,right paraspinal,50,51,221,386,8,8,197,132.756,49.09645,31.7761,mean
+Back muscle,right paraspinal,50,52,221,386,8,8,197,132.756,47.11675,32.5619,mean
+Back muscle,left paraspinal,50,48,299,383,8,8,197,132.756,40.87817,31.9736,mean
+Back muscle,left paraspinal,50,49,299,383,8,8,197,132.756,40.35025,37.2115,mean
+Back muscle,left paraspinal,50,50,299,383,8,8,197,132.756,38.44162,34.3141,mean
+Back muscle,left paraspinal,50,51,299,383,8,8,197,132.756,40.4467,31.8566,mean
+Back muscle,left paraspinal,50,52,299,383,8,8,197,132.756,41.5533,36.5329,mean
+Back muscle,right paraspinal,65,63,215,393,8,8,197,132.756,51.0203,32.1597,mean
+Back muscle,right paraspinal,65,64,215,393,8,8,197,132.756,53.11675,29.5051,mean
+Back muscle,right paraspinal,65,65,215,393,8,8,197,132.756,51.13198,31.3604,mean
+Back muscle,right paraspinal,65,66,215,393,8,8,197,132.756,50.86802,28.5992,mean
+Back muscle,right paraspinal,65,67,215,393,8,8,197,132.756,49.46193,29.9769,mean
+Back muscle,left paraspinal,65,63,298,385,8,8,197,132.756,46.77665,35.2855,mean
+Back muscle,left paraspinal,65,64,298,385,8,8,197,132.756,46.05584,34.1215,mean
+Back muscle,left paraspinal,65,65,298,385,8,8,197,132.756,43.1269,29.9565,mean
+Back muscle,left paraspinal,65,66,298,385,8,8,197,132.756,47.25888,34.7423,mean
+Back muscle,left paraspinal,65,67,298,385,8,8,197,132.756,46.94924,40.7492,mean
+Subcutaneous fat,right anterior,35,33,151,120,11,11,377,254.055,-118.02387,25.8844,mean
+Subcutaneous fat,right anterior,35,34,151,120,11,11,377,254.055,-119.17241,26.0917,mean
+Subcutaneous fat,right anterior,35,35,151,120,11,11,377,254.055,-117.0,24.809,mean
+Subcutaneous fat,right anterior,35,36,151,120,11,11,377,254.055,-116.96286,23.3786,mean
+Subcutaneous fat,right anterior,35,37,151,120,11,11,377,254.055,-115.81432,26.18,mean
+Subcutaneous fat,left anterior,35,33,355,121,11,11,377,254.055,-119.34218,25.2582,mean
+Subcutaneous fat,left anterior,35,34,355,121,11,11,377,254.055,-119.93369,26.0879,mean
+Subcutaneous fat,left anterior,35,35,355,121,11,11,377,254.055,-119.40318,23.351,mean
+Subcutaneous fat,left anterior,35,36,355,121,11,11,377,254.055,-118.69761,26.6782,mean
+Subcutaneous fat,left anterior,35,37,355,121,11,11,377,254.055,-117.38727,25.7978,mean
+Subcutaneous fat,right anterior,50,48,151,122,11,11,377,254.055,-120.33687,23.8565,mean
+Subcutaneous fat,right anterior,50,49,151,122,11,11,377,254.055,-118.98408,22.6436,mean
+Subcutaneous fat,right anterior,50,50,151,122,11,11,377,254.055,-117.49072,21.8844,mean
+Subcutaneous fat,right anterior,50,51,151,122,11,11,377,254.055,-117.37666,25.0126,mean
+Subcutaneous fat,right anterior,50,52,151,122,11,11,377,254.055,-119.44297,24.7414,mean
+Subcutaneous fat,left anterior,50,48,355,123,11,11,377,254.055,-107.92838,28.6014,mean
+Subcutaneous fat,left anterior,50,49,355,123,11,11,377,254.055,-110.74536,25.5563,mean
+Subcutaneous fat,left anterior,50,50,355,123,11,11,377,254.055,-115.01592,23.9204,mean
+Subcutaneous fat,left anterior,50,51,355,123,11,11,377,254.055,-119.77719,25.7309,mean
+Subcutaneous fat,left anterior,50,52,355,123,11,11,377,254.055,-121.68966,24.987,mean
+Subcutaneous fat,right anterior,65,63,151,127,11,11,377,254.055,-109.22546,28.3292,mean
+Subcutaneous fat,right anterior,65,64,151,127,11,11,377,254.055,-112.61273,25.4219,mean
+Subcutaneous fat,right anterior,65,65,151,127,11,11,377,254.055,-114.94164,25.7936,mean
+Subcutaneous fat,right anterior,65,66,151,127,11,11,377,254.055,-115.15915,21.8938,mean
+Subcutaneous fat,right anterior,65,67,151,127,11,11,377,254.055,-116.35279,26.4453,mean
+Subcutaneous fat,left anterior,65,63,355,125,11,11,377,254.055,-122.32361,23.346,mean
+Subcutaneous fat,left anterior,65,64,355,125,11,11,377,254.055,-122.8939,23.6033,mean
+Subcutaneous fat,left anterior,65,65,355,125,11,11,377,254.055,-123.11671,23.6302,mean
+Subcutaneous fat,left anterior,65,66,355,125,11,11,377,254.055,-124.04509,22.1832,mean
+Subcutaneous fat,left anterior,65,67,355,125,11,11,377,254.055,-124.53316,22.165,mean
+Aortic blood,descending thoracic,100,98,289,301,9,9,253,170.493,49.16206,29.1,mean
+Aortic blood,descending thoracic,100,99,289,301,9,9,253,170.493,50.99209,29.2415,mean
+Aortic blood,descending thoracic,100,100,289,301,9,9,253,170.493,55.74704,28.3908,mean
+Aortic blood,descending thoracic,100,101,289,301,9,9,253,170.493,47.79842,27.8397,mean
+Aortic blood,descending thoracic,100,102,290,301,9,9,253,170.493,39.71937,30.6409,mean
+Aortic blood,descending thoracic,105,103,290,301,9,9,253,170.493,42.59289,29.2643,mean
+Aortic blood,descending thoracic,105,104,290,302,9,9,253,170.493,42.60079,25.6931,mean
+Aortic blood,descending thoracic,105,105,290,302,9,9,253,170.493,41.60079,27.426,mean
+Aortic blood,descending thoracic,105,106,290,302,9,9,253,170.493,45.4664,27.4241,mean
+Aortic blood,descending thoracic,105,107,291,302,9,9,253,170.493,46.73913,25.5292,mean
+Aortic blood,descending thoracic,110,108,291,302,9,9,253,170.493,43.30435,24.2972,mean
+Aortic blood,descending thoracic,110,109,291,302,9,9,253,170.493,44.11067,28.6106,mean
+Aortic blood,descending thoracic,110,110,292,302,9,9,253,170.493,47.05138,28.3957,mean
+Aortic blood,descending thoracic,110,111,292,303,9,9,253,170.493,47.89723,23.735,mean
+Aortic blood,descending thoracic,110,112,292,303,9,9,253,170.493,49.44269,23.5814,mean
+Aortic blood,descending thoracic,115,113,292,303,9,9,253,170.493,47.18972,23.2686,mean
+Aortic blood,descending thoracic,115,114,292,303,9,9,253,170.493,45.20949,22.6421,mean
+Aortic blood,descending thoracic,115,115,293,303,9,9,253,170.493,40.84585,25.6695,mean
+Aortic blood,descending thoracic,115,116,293,303,9,9,253,170.493,40.0,24.6918,mean
+Aortic blood,descending thoracic,115,117,293,304,9,9,253,170.493,46.12253,27.7648,mean
+Aortic blood,descending thoracic,120,118,294,304,9,9,253,170.493,47.00395,23.4169,mean
+Aortic blood,descending thoracic,120,119,294,304,9,9,253,170.493,50.57312,23.953,mean
+Aortic blood,descending thoracic,120,120,294,304,9,9,253,170.493,50.62055,24.7317,mean
+Aortic blood,descending thoracic,120,121,294,304,9,9,253,170.493,48.68775,23.5738,mean
+Aortic blood,descending thoracic,120,122,294,304,9,9,253,170.493,47.98419,24.9501,mean
+Aortic blood,descending thoracic,125,123,294,304,9,9,253,170.493,47.0,27.0204,mean
+Aortic blood,descending thoracic,125,124,294,304,9,9,253,170.493,44.43083,25.1371,mean
+Aortic blood,descending thoracic,125,125,294,304,9,9,253,170.493,45.79051,25.3388,mean
+Aortic blood,descending thoracic,125,126,294,304,9,9,253,170.493,43.2253,26.5769,mean
+Aortic blood,descending thoracic,125,127,294,304,9,9,253,170.493,39.88933,23.3193,mean
+Aortic blood,descending thoracic,130,128,294,304,9,9,253,170.493,40.94071,24.7958,mean
+Aortic blood,descending thoracic,130,129,294,304,9,9,253,170.493,49.74704,25.9007,mean
+Aortic blood,descending thoracic,130,130,294,304,9,9,253,170.493,53.88538,24.0179,mean
+Aortic blood,descending thoracic,130,131,295,305,9,9,253,170.493,49.28063,27.9295,mean
+Aortic blood,descending thoracic,130,132,295,305,9,9,253,170.493,47.89723,25.3589,mean
+Aortic blood,descending thoracic,135,133,295,305,9,9,253,170.493,47.32411,22.123,mean
+Aortic blood,descending thoracic,135,134,295,305,9,9,253,170.493,48.65613,24.1801,mean
+Aortic blood,descending thoracic,135,135,295,305,9,9,253,170.493,48.01581,22.2332,mean
+Aortic blood,descending thoracic,135,136,295,305,9,9,253,170.493,48.53755,21.4538,mean
+Aortic blood,descending thoracic,135,137,295,305,9,9,253,170.493,49.17787,21.2198,mean
+Aortic blood,descending thoracic,140,138,295,305,9,9,253,170.493,51.47431,22.4314,mean
+Aortic blood,descending thoracic,140,139,295,305,9,9,253,170.493,53.75099,23.0986,mean
+Aortic blood,descending thoracic,140,140,295,305,9,9,253,170.493,52.64822,25.0293,mean
+Aortic blood,descending thoracic,140,141,295,305,9,9,253,170.493,52.0751,25.7286,mean
+Aortic blood,descending thoracic,140,142,295,305,9,9,253,170.493,50.74704,22.648,mean
+Aortic blood,descending thoracic,145,143,295,305,9,9,253,170.493,49.05534,20.8483,mean
+Aortic blood,descending thoracic,145,144,294,304,9,9,253,170.493,43.12648,22.0048,mean
+Aortic blood,descending thoracic,145,145,294,304,9,9,253,170.493,41.15415,21.7611,mean
+Aortic blood,descending thoracic,145,146,294,304,9,9,253,170.493,41.29644,23.4589,mean
+Aortic blood,descending thoracic,145,147,294,304,9,9,253,170.493,44.18577,21.4078,mean
+Aortic blood,descending thoracic,150,148,294,304,9,9,253,170.493,42.20158,21.4806,mean
+Aortic blood,descending thoracic,150,149,294,304,9,9,253,170.493,43.24901,24.4735,mean
+Aortic blood,descending thoracic,150,150,294,304,9,9,253,170.493,43.37549,24.6887,mean
+Aortic blood,descending thoracic,150,151,293,303,9,9,253,170.493,45.4664,24.8242,mean
+Aortic blood,descending thoracic,150,152,293,303,9,9,253,170.493,47.34387,26.3763,mean
+Aortic blood,descending thoracic,155,153,293,303,9,9,253,170.493,45.42292,22.2202,mean
+Aortic blood,descending thoracic,155,154,293,303,9,9,253,170.493,44.93281,22.4039,mean
+Aortic blood,descending thoracic,155,155,293,303,9,9,253,170.493,44.86561,20.4545,mean
+Aortic blood,descending thoracic,155,156,293,303,9,9,253,170.493,42.3004,22.7707,mean
+Aortic blood,descending thoracic,155,157,292,302,9,9,253,170.493,41.10277,22.1191,mean
+Aortic blood,descending thoracic,160,158,292,302,9,9,253,170.493,42.09486,21.2764,mean
+Aortic blood,descending thoracic,160,159,292,302,9,9,253,170.493,42.97628,21.6559,mean
+Aortic blood,descending thoracic,160,160,292,302,9,9,253,170.493,45.2332,24.5677,mean
+Aortic blood,descending thoracic,160,161,292,302,9,9,253,170.493,45.86957,23.6309,mean
+Aortic blood,descending thoracic,160,162,292,301,9,9,253,170.493,47.21344,22.5862,mean
+Aortic blood,descending thoracic,165,163,292,301,9,9,253,170.493,46.38735,21.3621,mean
+Aortic blood,descending thoracic,165,164,292,300,9,9,253,170.493,46.33992,21.7745,mean
+Aortic blood,descending thoracic,165,165,292,300,9,9,253,170.493,47.58498,23.1439,mean
+Aortic blood,descending thoracic,165,166,291,299,9,9,253,170.493,52.87352,21.3813,mean
+Aortic blood,descending thoracic,165,167,291,299,9,9,253,170.493,55.45059,22.167,mean
+Aortic blood,descending thoracic,170,168,291,298,9,9,253,170.493,52.31225,21.9664,mean
+Aortic blood,descending thoracic,170,169,291,298,9,9,253,170.493,52.26482,20.7347,mean
+Aortic blood,descending thoracic,170,170,291,298,9,9,253,170.493,47.36364,20.0835,mean
+Aortic blood,descending thoracic,170,171,291,297,9,9,253,170.493,47.99209,22.8967,mean
+Aortic blood,descending thoracic,170,172,291,297,9,9,253,170.493,48.66798,19.9006,mean
+Aortic blood,descending thoracic,175,173,291,296,9,9,253,170.493,46.86166,21.6242,mean
+Aortic blood,descending thoracic,175,174,291,296,9,9,253,170.493,47.55731,19.3125,mean
+Aortic blood,descending thoracic,175,175,290,295,9,9,253,170.493,46.94466,21.8653,mean
+Aortic blood,descending thoracic,175,176,290,295,9,9,253,170.493,49.13439,22.7029,mean
+Aortic blood,descending thoracic,175,177,290,294,9,9,253,170.493,48.78261,25.9319,mean
+Aortic blood,descending thoracic,180,178,290,294,9,9,253,170.493,48.81028,23.7857,mean
+Aortic blood,descending thoracic,180,179,290,293,9,9,253,170.493,47.47826,20.8705,mean
+Aortic blood,descending thoracic,180,180,290,293,9,9,253,170.493,47.40711,21.4983,mean
+Aortic blood,descending thoracic,180,181,290,293,9,9,253,170.493,48.53755,20.9091,mean
+Aortic blood,descending thoracic,180,182,290,293,9,9,253,170.493,48.03953,22.4548,mean
+T12 trabeculae,anterior central,33,33,255,315,14,8,345,232.491,181.29855,48.5195,check
+T12 trabeculae,anterior central,34,34,255,315,14,8,345,232.491,178.7913,49.9747,check
+T12 trabeculae,anterior central,35,35,255,315,14,8,345,232.491,181.09855,43.9827,mean
+T12 trabeculae,anterior central,36,36,255,315,14,8,345,232.491,186.89565,41.1637,check
+T12 trabeculae,anterior central,37,37,255,315,14,8,345,232.491,185.41159,44.769,check

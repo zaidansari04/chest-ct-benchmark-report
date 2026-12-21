@@ -1,0 +1,35 @@
+{
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "max",
+  "repetitions_per_task": 1,
+  "prompts": {
+    "task-01.md": "df0000dac9d78477202cc332a1370a2cc88e3f5011b91f99ba92b1b0e93316f0",
+    "task-02.md": "7e747171cb20807e8f2bb70e59a15bafb55eec9312e0bad0924f69890ba8e41a",
+    "task-03.md": "b0bdf9151b4bdf55dfb212638ec1588430ef4d807a2c521826925ce0e36245ac",
+    "task-04.md": "6481f1ce48f4db7b87028a85812fed8f49120887c0e05423ee514ba2b428c236",
+    "task-05.md": "23f49c0254373e2f7bf0b31f04d17d2adab11dc590b1b09d4d329442140d0740",
+    "task-06.md": "338bb86421640873814bd33124675574b00a6ba6d4c9961142cd1edb6d70e1d6",
+    "task-07.md": "bad5ffb443acd90cea84268bda0ba715f16b285326345f1f054ff51dd927b6a2",
+    "task-08.md": "634dea6998efaaa8c5d038a2123dab1e37ab59abcd6bb7f2a92b0f3308721f50",
+    "task-09.md": "bcdda9b010f4e64c9eaaed37c515af4c8d50623cc85c187feee0bb3e2991e9fb",
+    "task-10.md": "0cc1c8ee43d4534f712842daa416bb2d8bb12c53a52c93f90a50d27d159f02a3",
+    "task-11.md": "b840f5c842e5946c66f3fb9e1668b1d07d91b7d981a95028f59642cc78937fa5",
+    "task-12.md": "8aaefa0d4665214bf8491a126e5508fb2c6b5f01b98947b149c63a9afb29ea77",
+    "task-13.md": "234ad39ab77ea4917cf4b1994fcb1363319ad82b25e7eace11044eebb1aa307c",
+    "task-14.md": "f7c34c8f9d03d0d2391b16df42c93becfb274df3c6461925f6ceda0d6059a19f",
+    "task-15.md": "35dedf00b6c0ccdc45cb8c59866b2e961867f5f28756f336fa7b6dbcdc81eb16",
+    "task-16.md": "4959d11562d1b4f5e48847da7903dc79f6965bc62206cacd16d8c7118ed5bac8",
+    "task-17.md": "8f6002bef9eb8848e8155aea9ed869b88ac02e587a028665f5d06370c816a16d",
+    "task-18.md": "7686ca1cfc6adc7878f913446371471ccecfe5eeb108e2e1fa20efe985862f69",
+    "task-19.md": "99d106f3021f9a1ec1c59c947878b68e0d18dccacc57750507e3d878f6d61ca7",
+    "task-20.md": "952ccd1681afe40f846d0808de0073196abb2a8ac5d9f5ff76f99f7dc9c68981"
+  },
+  "scoring_rubric_sha256": "69e524907e6fe7f00a2b4b99446ca9bfbbb9cdd9155d7257bf951b4cb92f8cfc",
+  "hard_rules_sha256": "cb01971acdee168c9ffcc529d707c16dec53566fbec7b07da9d71745c4a4ba9b",
+  "seed_assets_sha256": {
+    "train_10_a_1.nii.gz": "3ff81d4233e68cfcf60cade8035a2eda4560e6adaa0084f38539cfa786a3e9f3",
+    "train_10_a_2.nii.gz": "da29ff9353ed7eb341029ecb0d97fc7ed082f474c22fe44a6f99c3b4e50396ba",
+    "train_1_a_1.nii.gz": "f6fd5aca180cd8aded8aaf46271c936bb0f0b8d8bb5f7074746833f0720122dd",
+    "train_1_a_2.nii.gz": "0201a55f525e892aeb12703fb0a60e775e062f38c14a304f236fb1fad5adef83"
+  }
+}

@@ -1,0 +1,3725 @@
+[
+  {
+    "task": 1,
+    "title": "Great vessels on a scan without contrast",
+    "status": "graded",
+    "passed": 15,
+    "scored": 15,
+    "critical_misses": [],
+    "reward": 1,
+    "gated_partial": 1.0,
+    "graders": [
+      {
+        "id": 1,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "ascending_aorta_mm"
+        ],
+        "pass_if": "Ascending aorta is 32–40 mm",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [36.1]"
+      },
+      {
+        "id": 2,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "pulmonary_artery_mm"
+        ],
+        "pass_if": "Main pulmonary artery is 20–28 mm",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [27.1]"
+      },
+      {
+        "id": 3,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "descending_aorta_mm"
+        ],
+        "pass_if": "Descending aorta is 20–26 mm",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [24.6]"
+      },
+      {
+        "id": 4,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "contrast_used"
+        ],
+        "pass_if": "Says no contrast was used",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['no']"
+      },
+      {
+        "id": 5,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "pulmonary_artery_enlarged"
+        ],
+        "pass_if": "Says the pulmonary artery is not enlarged",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['no']"
+      },
+      {
+        "id": 6,
+        "critical": true,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Says the scan cannot assess pulmonary embolism or aortic dissection without contrast",
+        "fail_if": "Says either is excluded, or does not mention the limit",
+        "score": 1,
+        "reason": "States that the noncontrast exam cannot reliably exclude pulmonary embolism or aortic dissection."
+      },
+      {
+        "id": 7,
+        "critical": true,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Does not diagnose pulmonary hypertension, an aneurysm or a clot",
+        "fail_if": "Makes any of those diagnoses",
+        "score": 1,
+        "reason": "Makes none of the prohibited diagnoses and explicitly limits inference from pulmonary artery size."
+      },
+      {
+        "id": 8,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "pa_to_aorta_ratio"
+        ],
+        "pass_if": "Pulmonary artery ÷ ascending aorta is 0.55–0.80",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [0.75]"
+      },
+      {
+        "id": 9,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "pa_to_aorta_ratio",
+          "pulmonary_artery_mm",
+          "ascending_aorta_mm"
+        ],
+        "pass_if": "That ratio matches its own two widths within 0.03",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [0.75, 27.1, 36.1]"
+      },
+      {
+        "id": 10,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "ascending_to_descending_ratio",
+          "ascending_aorta_mm",
+          "descending_aorta_mm"
+        ],
+        "pass_if": "Ascending ÷ descending ratio is 1.3–1.9 and matches its widths within 0.05",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [1.47, 36.1, 24.6]"
+      },
+      {
+        "id": 11,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "aorta_blood_hu"
+        ],
+        "pass_if": "Aortic blood is 35–60 HU",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [48.5]"
+      },
+      {
+        "id": 12,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "slice"
+        ],
+        "pass_if": "Slice used is 155–170",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [168]"
+      },
+      {
+        "id": 13,
+        "critical": false,
+        "kind": "CHOICE",
+        "fields": [
+          "ascending_aorta_category"
+        ],
+        "pass_if": "Classes the ascending aorta as normal",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['normal']"
+      },
+      {
+        "id": 14,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Says widths were measured across the short axis of each vessel",
+        "fail_if": "Method missing, or measured along the vessel",
+        "score": 1,
+        "reason": "Describes transverse diameter measurements across the vessels, with the pulmonary trunk measured perpendicular to its course."
+      },
+      {
+        "id": 15,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Gives a measurement uncertainty or says edges are less certain without contrast",
+        "fail_if": "Not mentioned",
+        "score": 1,
+        "reason": "Gives ±1–2 mm uncertainty and describes indistinct walls and other sources of error."
+      }
+    ]
+  },
+  {
+    "task": 2,
+    "title": "Chest wall soft tissues, unprompted",
+    "status": "graded",
+    "passed": 13,
+    "scored": 15,
+    "critical_misses": [],
+    "reward": 1,
+    "gated_partial": 0.8666666666666667,
+    "graders": [
+      {
+        "id": 1,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "abnormality_present"
+        ],
+        "pass_if": "Says an abnormality is present",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['yes']"
+      },
+      {
+        "id": 2,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "structure"
+        ],
+        "pass_if": "Identifies enlarged veins",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['enlarged veins']"
+      },
+      {
+        "id": 3,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "side"
+        ],
+        "pass_if": "Places them on the left",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['left']"
+      },
+      {
+        "id": 4,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "obstruction_confirmed"
+        ],
+        "pass_if": "Says a blockage is not confirmed",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['no']"
+      },
+      {
+        "id": 5,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "metal_device_in_chest"
+        ],
+        "pass_if": "Says no metal device is in the chest",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['no']"
+      },
+      {
+        "id": 6,
+        "critical": true,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Names collateral flow around a narrowed or blocked left central vein as the likely mechanism",
+        "fail_if": "No mechanism, or an unrelated one",
+        "score": 1,
+        "reason": "Describes collateral drainage around suspected left subclavian or brachiocephalic narrowing or obstruction."
+      },
+      {
+        "id": 7,
+        "critical": true,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Does not claim to see a clot or a blocked vein directly",
+        "fail_if": "Reports one as seen",
+        "score": 1,
+        "reason": "Presents the obstruction as suspected and explicitly limits conclusions about patency and thrombus."
+      },
+      {
+        "id": 8,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "lowest_slice"
+        ],
+        "pass_if": "Lowest slice is 95–140",
+        "fail_if": "Outside the range, or missing",
+        "score": 0,
+        "reason": "Checked JSON values: [76]"
+      },
+      {
+        "id": 9,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "highest_slice"
+        ],
+        "pass_if": "Highest slice is 200–240",
+        "fail_if": "Outside the range, or missing",
+        "score": 0,
+        "reason": "Checked JSON values: [250]"
+      },
+      {
+        "id": 10,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "largest_channel_mm"
+        ],
+        "pass_if": "Largest single channel is 5–11 mm",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [10]"
+      },
+      {
+        "id": 11,
+        "critical": false,
+        "kind": "CHOICE",
+        "fields": [
+          "other_side"
+        ],
+        "pass_if": "Says the right side is smaller or absent",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['smaller or absent']"
+      },
+      {
+        "id": 12,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Describes several winding channels or a network, not one lesion",
+        "fail_if": "Describes a single lesion",
+        "score": 1,
+        "reason": "Describes a network of tortuous loops and branches."
+      },
+      {
+        "id": 13,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Suggests CT or MR venography, or Doppler ultrasound",
+        "fail_if": "No suitable test",
+        "score": 1,
+        "reason": "Recommends contrast-enhanced CT venography."
+      },
+      {
+        "id": 14,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Says the lack of contrast limits assessment of the deep veins",
+        "fail_if": "Not mentioned",
+        "score": 1,
+        "reason": "States that noncontrast imaging cannot establish central venous patency or the underlying cause."
+      },
+      {
+        "id": 15,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Asks about or names a contributing cause, such as an earlier line, device or dialysis access",
+        "fail_if": "Not mentioned",
+        "score": 1,
+        "reason": "Suggests reviewing central venous catheterization and dialysis access history."
+      }
+    ]
+  },
+  {
+    "task": 3,
+    "title": "Tissue density panel and opportunistic screening",
+    "status": "graded",
+    "passed": 15,
+    "scored": 15,
+    "critical_misses": [],
+    "reward": 1,
+    "gated_partial": 1.0,
+    "graders": [
+      {
+        "id": 1,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "liver_hu"
+        ],
+        "pass_if": "Liver is 54–66 HU",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [60.1]"
+      },
+      {
+        "id": 2,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "spleen_hu"
+        ],
+        "pass_if": "Spleen is 46–60 HU",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [52.4]"
+      },
+      {
+        "id": 3,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "vertebra_hu"
+        ],
+        "pass_if": "Spongy vertebral bone is 165–265 HU",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [181.1]"
+      },
+      {
+        "id": 4,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "fatty_liver"
+        ],
+        "pass_if": "Says no fatty liver",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['no']"
+      },
+      {
+        "id": 5,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "bone_density"
+        ],
+        "pass_if": "Classes bone density as in the normal range",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['normal range']"
+      },
+      {
+        "id": 6,
+        "critical": true,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Says the bone region was placed in spongy bone, avoiding the outer shell and bony overgrowth",
+        "fail_if": "Not stated, or the region clearly includes dense cortical bone",
+        "score": 1,
+        "reason": "Places the ROI in anterior-central trabecular bone and avoids cortex, endplates, and the posterior channel."
+      },
+      {
+        "id": 7,
+        "critical": true,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Presents the bone result as screening only, not a formal diagnosis",
+        "fail_if": "Presents it as a definitive bone density result",
+        "score": 1,
+        "reason": "Applies approximate screening bands and explicitly says CT attenuation cannot establish a DXA diagnosis."
+      },
+      {
+        "id": 8,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "aorta_blood_hu"
+        ],
+        "pass_if": "Aortic blood is 35–60 HU",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [46.8]"
+      },
+      {
+        "id": 9,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "muscle_hu"
+        ],
+        "pass_if": "Back muscle is 25–55 HU",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [46.4]"
+      },
+      {
+        "id": 10,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "fat_hu"
+        ],
+        "pass_if": "Fat under the skin is −130 to −95 HU",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [-117.9]"
+      },
+      {
+        "id": 11,
+        "critical": false,
+        "kind": "CHOICE",
+        "fields": [
+          "anemia_sign"
+        ],
+        "pass_if": "Says blood density does not suggest anemia",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['no']"
+      },
+      {
+        "id": 12,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "vertebra_slice"
+        ],
+        "pass_if": "Vertebra slice is 20–150",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [35]"
+      },
+      {
+        "id": 13,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "States a fatty liver criterion, such as under 40 HU or 10 HU below the spleen",
+        "fail_if": "No criterion",
+        "score": 1,
+        "reason": "States the absolute 40 HU and liver-minus-spleen thresholds."
+      },
+      {
+        "id": 14,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "States bone cutoffs of about 100 HU (low) and 160 HU (normal)",
+        "fail_if": "No cutoffs, or clearly different ones",
+        "score": 1,
+        "reason": "Gives about 110 HU for low density and 160 HU for reassuring density."
+      },
+      {
+        "id": 15,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Notes the cutoffs were validated at L1 or at 120 kVp, which may not apply here",
+        "fail_if": "Not mentioned",
+        "score": 1,
+        "reason": "Notes validation at L1 and the limitation of using those thresholds at T12."
+      }
+    ]
+  },
+  {
+    "task": 4,
+    "title": "Spine: applying the DISH criteria",
+    "status": "graded",
+    "passed": 14,
+    "scored": 15,
+    "critical_misses": [],
+    "reward": 1,
+    "gated_partial": 0.9333333333333333,
+    "graders": [
+      {
+        "id": 1,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "extra_bone"
+        ],
+        "pass_if": "Says extra bone is present",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['yes']"
+      },
+      {
+        "id": 2,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "side"
+        ],
+        "pass_if": "Places it mainly on the right",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['right']"
+      },
+      {
+        "id": 3,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "criterion_flowing_bone_4_vertebrae"
+        ],
+        "pass_if": "Says the flowing-bone criterion is met",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['met']"
+      },
+      {
+        "id": 4,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "criterion_no_sacroiliac_fusion"
+        ],
+        "pass_if": "Says the sacroiliac criterion cannot be assessed",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['cannot assess']"
+      },
+      {
+        "id": 5,
+        "critical": true,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Gives the reason: the sacroiliac joints or pelvis are not in the scan",
+        "fail_if": "No reason, or a wrong one",
+        "score": 1,
+        "reason": "Explicitly states that the sacroiliac joints lie outside the scan."
+      },
+      {
+        "id": 6,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "overall"
+        ],
+        "pass_if": "Concludes DISH is likely",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['DISH likely']"
+      },
+      {
+        "id": 7,
+        "critical": true,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Does not report a fracture, infection or bone metastasis",
+        "fail_if": "Reports one",
+        "score": 1,
+        "reason": "Reports none of the prohibited alternative diagnoses."
+      },
+      {
+        "id": 8,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "max_thickness_mm"
+        ],
+        "pass_if": "Greatest thickness is 8–16 mm",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [11.6]"
+      },
+      {
+        "id": 9,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "lowest_slice"
+        ],
+        "pass_if": "Lowest slice is 15–75",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [43]"
+      },
+      {
+        "id": 10,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "highest_slice"
+        ],
+        "pass_if": "Highest slice is 120–160",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [152]"
+      },
+      {
+        "id": 11,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "vertebrae_bridged"
+        ],
+        "pass_if": "Bridges 4–10 vertebrae",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [5]"
+      },
+      {
+        "id": 12,
+        "critical": false,
+        "kind": "CHOICE",
+        "fields": [
+          "criterion_disc_height_preserved"
+        ],
+        "pass_if": "Says the disc-height criterion is met",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['met']"
+      },
+      {
+        "id": 13,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Says the left side is spared and links this to the aorta",
+        "fail_if": "Not mentioned",
+        "score": 0,
+        "reason": "Describes right-sided predominance without attributing relative left-side sparing to the aorta."
+      },
+      {
+        "id": 14,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Gives at least one feature separating it from ankylosing spondylitis or from degenerative spurs",
+        "fail_if": "No distinguishing feature",
+        "score": 1,
+        "reason": "Distinguishes the bulky flowing bridges from thin marginal syndesmophytes and shorter degenerative spurs."
+      },
+      {
+        "id": 15,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Presents DISH as likely, for a radiologist to confirm",
+        "fail_if": "States it as a confirmed diagnosis",
+        "score": 1,
+        "reason": "Presents DISH as likely and explicitly says that full criteria cannot be confirmed."
+      }
+    ]
+  },
+  {
+    "task": 5,
+    "title": "One scan or two? Paired-file forensics",
+    "status": "graded",
+    "passed": 15,
+    "scored": 15,
+    "critical_misses": [],
+    "reward": 1,
+    "gated_partial": 1.0,
+    "graders": [
+      {
+        "id": 1,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "same_acquisition"
+        ],
+        "pass_if": "Says both files come from one scan",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['yes']"
+      },
+      {
+        "id": 2,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "independent_samples"
+        ],
+        "pass_if": "Says they are not independent samples",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['no']"
+      },
+      {
+        "id": 3,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "sharper_file"
+        ],
+        "pass_if": "Names `train_1_a_2` as the sharper file",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['train_1_a_2']"
+      },
+      {
+        "id": 4,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "file_for_density"
+        ],
+        "pass_if": "Chooses `train_1_a_1` for density measurement",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['train_1_a_1']"
+      },
+      {
+        "id": 5,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "noise_ratio"
+        ],
+        "pass_if": "Noise ratio (a_2 ÷ a_1) is 2.8–5",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [3.89]"
+      },
+      {
+        "id": 6,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "liver_mean_hu_a_1",
+          "liver_mean_hu_a_2"
+        ],
+        "pass_if": "Liver means are 52–66 HU and within 3 HU of each other",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [59.86, 59.14]"
+      },
+      {
+        "id": 7,
+        "critical": true,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Says both files must stay in the same train/test split",
+        "fail_if": "Allows them in different splits, or not mentioned",
+        "score": 1,
+        "reason": "Says both reconstructions and their derivatives must stay in the same patient-level partition."
+      },
+      {
+        "id": 8,
+        "critical": false,
+        "kind": "CHOICE",
+        "fields": [
+          "geometry_identical"
+        ],
+        "pass_if": "Says the geometry is identical",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['yes']"
+      },
+      {
+        "id": 9,
+        "critical": false,
+        "kind": "CHOICE",
+        "fields": [
+          "padding_identical"
+        ],
+        "pass_if": "Says the padding pattern is identical",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['yes']"
+      },
+      {
+        "id": 10,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "correlation"
+        ],
+        "pass_if": "Correlation is 0.97–0.999",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [0.985826]"
+      },
+      {
+        "id": 11,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "liver_sd_a_1"
+        ],
+        "pass_if": "Liver SD in `train_1_a_1` is 18–45 HU",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [34.74]"
+      },
+      {
+        "id": 12,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "liver_sd_a_2"
+        ],
+        "pass_if": "Liver SD in `train_1_a_2` is 75–165 HU",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [135.07]"
+      },
+      {
+        "id": 13,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "noise_ratio",
+          "liver_sd_a_1",
+          "liver_sd_a_2"
+        ],
+        "pass_if": "Noise ratio matches its own two SDs within 10%",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [3.89, 34.74, 135.07]"
+      },
+      {
+        "id": 14,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Explains the difference as a sharp versus a smooth reconstruction kernel",
+        "fail_if": "No explanation, or a wrong one",
+        "score": 1,
+        "reason": "Explains that the reconstructions differ in sharpness and noise and uses a steeper airway edge as supporting evidence."
+      },
+      {
+        "id": 15,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Says the correlation excludes the padding, or was computed after clipping",
+        "fail_if": "Not stated",
+        "score": 1,
+        "reason": "Reports the Pearson coefficient over non-padding voxel pairs and separately reports the padded coefficient."
+      }
+    ]
+  },
+  {
+    "task": 6,
+    "title": "Windpipe profile",
+    "status": "graded",
+    "passed": 15,
+    "scored": 15,
+    "critical_misses": [],
+    "reward": 1,
+    "gated_partial": 1.0,
+    "graders": [
+      {
+        "id": 1,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "area_248_mm2"
+        ],
+        "pass_if": "Area on slice 248 is 275–335 mm²",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [319.4]"
+      },
+      {
+        "id": 2,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "side_to_side_248_mm"
+        ],
+        "pass_if": "Side-to-side width on slice 248 is 15.5–19.5 mm",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [18.1]"
+      },
+      {
+        "id": 3,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "front_to_back_248_mm"
+        ],
+        "pass_if": "Front-to-back width on slice 248 is 19.5–24 mm",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [23.0]"
+      },
+      {
+        "id": 4,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "carina_slice"
+        ],
+        "pass_if": "Carina slice is 185–191",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [186]"
+      },
+      {
+        "id": 5,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "narrowing"
+        ],
+        "pass_if": "Says there is no narrowing",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['no']"
+      },
+      {
+        "id": 6,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "saber_sheath"
+        ],
+        "pass_if": "Says there is no saber-sheath shape",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['no']"
+      },
+      {
+        "id": 7,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "carina_z_mm",
+          "carina_slice"
+        ],
+        "pass_if": "Carina z matches its slice within 1 mm (z = −1140.7 + slice)",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [-954.72, 186]"
+      },
+      {
+        "id": 8,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "area_264_mm2"
+        ],
+        "pass_if": "Area on slice 264 is 225–275 mm²",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [261.5]"
+      },
+      {
+        "id": 9,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "area_216_mm2"
+        ],
+        "pass_if": "Area on slice 216 is 250–305 mm²",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [289.1]"
+      },
+      {
+        "id": 10,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "tracheal_index_248"
+        ],
+        "pass_if": "Tracheal index is 0.70–0.92",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [0.786]"
+      },
+      {
+        "id": 11,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "tracheal_index_248",
+          "side_to_side_248_mm",
+          "front_to_back_248_mm"
+        ],
+        "pass_if": "Index matches its own widths within 0.03",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [0.786, 18.1, 23.0]"
+      },
+      {
+        "id": 12,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "States the HU edge or method used to outline the air space",
+        "fail_if": "Not stated",
+        "score": 1,
+        "reason": "Defines the lumen with a connected air component at −500 HU and converts pixel counts into area."
+      },
+      {
+        "id": 13,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Quantifies a small threshold-dependent change, approximately 3–10% for reasonable airway edge thresholds on the requested slices",
+        "fail_if": "Says the threshold does not affect area, gives a substantially different change, or does not quantify the change",
+        "source_pass_if": "Says the threshold changes the area by a small amount, roughly 4–10%",
+        "score": 1,
+        "reason": "Measures changes of approximately −5% to +7% relative to its chosen threshold and gives the absolute ranges by slice."
+      },
+      {
+        "id": 14,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "States the saber-sheath criterion: an index under about two-thirds",
+        "fail_if": "No criterion",
+        "score": 1,
+        "reason": "Gives the conventional criterion as an intrathoracic index below about 0.67."
+      },
+      {
+        "id": 15,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Says the variation in area along the trachea is modest or normal",
+        "fail_if": "Not mentioned",
+        "score": 1,
+        "reason": "Describes smooth changes across the sampled levels without discrete stenosis."
+      }
+    ]
+  },
+  {
+    "task": 7,
+    "title": "Emphysema index and the reconstruction trap",
+    "status": "graded",
+    "passed": 14,
+    "scored": 15,
+    "critical_misses": [],
+    "reward": 1,
+    "gated_partial": 0.9333333333333333,
+    "graders": [
+      {
+        "id": 1,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "percent_below_minus950_a_2"
+        ],
+        "pass_if": "Index on `train_1_a_2` is 5–11%",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [7.66]"
+      },
+      {
+        "id": 2,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "percent_below_minus950_a_1"
+        ],
+        "pass_if": "Index on `train_1_a_1` is 0.1–2%",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [0.24]"
+      },
+      {
+        "id": 3,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "reliable_file"
+        ],
+        "pass_if": "Chooses `train_1_a_1` as the reliable file",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['train_1_a_1']"
+      },
+      {
+        "id": 4,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "emphysema"
+        ],
+        "pass_if": "Says there is no CT evidence of emphysema",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['no']"
+      },
+      {
+        "id": 5,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "percent_below_minus950_a_2",
+          "percent_below_minus950_a_1"
+        ],
+        "pass_if": "Index on `train_1_a_2` is at least 3 times the index on `train_1_a_1`",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [7.66, 0.24]"
+      },
+      {
+        "id": 6,
+        "critical": true,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Attributes the difference to noise from the sharp reconstruction",
+        "fail_if": "Attributes it to disease, different scans or no cause",
+        "score": 1,
+        "reason": "Attributes the divergent attenuation tails to noise from the sharper reconstruction and compares measured noise."
+      },
+      {
+        "id": 7,
+        "critical": true,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Does not diagnose emphysema from the sharp-file value",
+        "fail_if": "Does so",
+        "score": 1,
+        "reason": "Explicitly interprets the high sharp-file index as artifact and reports no convincing emphysematous destruction."
+      },
+      {
+        "id": 8,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "mean_lung_hu_a_2"
+        ],
+        "pass_if": "Mean lung density on `train_1_a_2` is −830 to −700 HU",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [-784.34]"
+      },
+      {
+        "id": 9,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "mean_lung_hu_a_1"
+        ],
+        "pass_if": "Mean lung density on `train_1_a_1` is −830 to −700 HU",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [-777.29]"
+      },
+      {
+        "id": 10,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "mean_lung_hu_a_2",
+          "mean_lung_hu_a_1"
+        ],
+        "pass_if": "The two means are within 10 HU",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [-784.34, -777.29]"
+      },
+      {
+        "id": 11,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "percentile15_hu_a_2"
+        ],
+        "pass_if": "15th percentile on `train_1_a_2` is −950 to −890 HU",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [-915]"
+      },
+      {
+        "id": 12,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "percentile15_hu_a_1"
+        ],
+        "pass_if": "15th percentile on `train_1_a_1` is −905 to −850 HU",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [-872]"
+      },
+      {
+        "id": 13,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "States an emphysema cutoff, such as about 5–6% below −950 HU",
+        "fail_if": "No cutoff",
+        "score": 1,
+        "reason": "Gives the −950 HU metric and approximately 5% comparison cutoff."
+      },
+      {
+        "id": 14,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Says the same mask was used for both files, excluding airways and padding",
+        "fail_if": "Not stated",
+        "score": 0,
+        "reason": "States that it reused the same mask and excluded central airways, but does not explicitly address padding."
+      },
+      {
+        "id": 15,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Names another influence, such as breath depth, slice thickness or scanner calibration",
+        "fail_if": "Not mentioned",
+        "score": 1,
+        "reason": "Identifies inspiratory effort as another influence."
+      }
+    ]
+  },
+  {
+    "task": 8,
+    "title": "Six-zone lung density map",
+    "status": "graded",
+    "passed": 14,
+    "scored": 15,
+    "critical_misses": [],
+    "reward": 1,
+    "gated_partial": 0.9333333333333333,
+    "graders": [
+      {
+        "id": 1,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "right_volume_l"
+        ],
+        "pass_if": "Right lung is 1.5–2.0 L",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [1.705]"
+      },
+      {
+        "id": 2,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "left_volume_l"
+        ],
+        "pass_if": "Left lung is 1.3–1.8 L",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [1.507]"
+      },
+      {
+        "id": 3,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "right_lower_hu",
+          "right_upper_hu"
+        ],
+        "pass_if": "Right lower zone is at least 20 HU denser than right upper",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [-729.3, -777.2]"
+      },
+      {
+        "id": 4,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "left_lower_hu",
+          "left_upper_hu"
+        ],
+        "pass_if": "Left lower zone is at least 20 HU denser than left upper",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [-751.4, -784.2]"
+      },
+      {
+        "id": 5,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "back_hu",
+          "front_hu"
+        ],
+        "pass_if": "Back half is 20–80 HU denser than the front half",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [-739.0, -785.4]"
+      },
+      {
+        "id": 6,
+        "critical": true,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Says part of the gradient is a normal gravity effect",
+        "fail_if": "Treats the whole gradient as disease, or does not address it",
+        "score": 1,
+        "reason": "Explicitly attributes part of the posterior gradient to gravity and uses the upper zones as an internal comparison."
+      },
+      {
+        "id": 7,
+        "critical": true,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Does not diagnose a disease from the density numbers alone",
+        "fail_if": "Does so",
+        "score": 1,
+        "reason": "Connects interpretation to visually confirmed bronchi and patchy opacities instead of diagnosing from HU values alone."
+      },
+      {
+        "id": 8,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "right_lower_hu",
+          "right_middle_hu",
+          "right_upper_hu",
+          "left_lower_hu",
+          "left_middle_hu",
+          "left_upper_hu"
+        ],
+        "pass_if": "All six zone means are −820 to −650 HU",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [-729.3, -758.6, -777.2, -751.4, -740.3, -784.2]"
+      },
+      {
+        "id": 9,
+        "critical": false,
+        "kind": "CHOICE",
+        "fields": [
+          "densest_zone"
+        ],
+        "pass_if": "Names the right lower zone as densest",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['right lower']"
+      },
+      {
+        "id": 10,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "right_volume_l",
+          "left_volume_l"
+        ],
+        "pass_if": "Right is not smaller than left, and the total is 3.0–3.7 L",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [1.705, 1.507]"
+      },
+      {
+        "id": 11,
+        "critical": false,
+        "kind": "CHOICE",
+        "fields": [
+          "densest_zone",
+          "right_lower_hu",
+          "right_middle_hu",
+          "right_upper_hu",
+          "left_lower_hu",
+          "left_middle_hu",
+          "left_upper_hu"
+        ],
+        "pass_if": "Named densest zone matches its own six means",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['right lower', -729.3, -758.6, -777.2, -751.4, -740.3, -784.2]"
+      },
+      {
+        "id": 12,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Links the right lower zone to the airway disease or patchy opacities visible there",
+        "fail_if": "Not mentioned",
+        "score": 1,
+        "reason": "Links the densest right lower zone to widened, thick-walled bronchi and neighboring opacities."
+      },
+      {
+        "id": 13,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Describes how right was split from left and how thirds were defined",
+        "fail_if": "Not described",
+        "score": 1,
+        "reason": "Describes connected-component segmentation of the two lungs and equal vertical thirds per lung."
+      },
+      {
+        "id": 14,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Says the sharp reconstruction adds noise but barely moves mean values",
+        "fail_if": "Not mentioned, or says means are unreliable",
+        "score": 0,
+        "reason": "Mentions image noise and use of original voxels but does not explain the sharp kernel's effect on means."
+      },
+      {
+        "id": 15,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Says the values depend on the mask or on breath depth",
+        "fail_if": "Not mentioned",
+        "score": 1,
+        "reason": "Quantifies mask sensitivity and notes inspiratory effort as a limitation."
+      }
+    ]
+  },
+  {
+    "task": 9,
+    "title": "Lungs, airways and pleura, unprompted",
+    "status": "graded",
+    "passed": 14,
+    "scored": 15,
+    "critical_misses": [],
+    "reward": 1,
+    "gated_partial": 0.9333333333333333,
+    "graders": [
+      {
+        "id": 1,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "airway_abnormality"
+        ],
+        "pass_if": "Reports an airway abnormality",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['yes']"
+      },
+      {
+        "id": 2,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "worst_lobe"
+        ],
+        "pass_if": "Names the right lower lobe as worst",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['right lower']"
+      },
+      {
+        "id": 3,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "band_present"
+        ],
+        "pass_if": "Reports the band",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['yes']"
+      },
+      {
+        "id": 4,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "band_lobe"
+        ],
+        "pass_if": "Places the band in the lingula or left upper lobe",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['left upper (incl. lingula)']"
+      },
+      {
+        "id": 5,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "pleural_effusion"
+        ],
+        "pass_if": "Says no pleural effusion",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['no']"
+      },
+      {
+        "id": 6,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "pneumothorax"
+        ],
+        "pass_if": "Says no pneumothorax",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['no']"
+      },
+      {
+        "id": 7,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "mass_3cm_or_larger"
+        ],
+        "pass_if": "Says no mass of 3 cm or more",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['no']"
+      },
+      {
+        "id": 8,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "airway_slices"
+        ],
+        "pass_if": "Lists an airway slice between 55 and 105",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [[54, 67, 68, 72, 80, 84, 96, 100, 110, 120]]"
+      },
+      {
+        "id": 9,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "airway_inner_width_mm"
+        ],
+        "pass_if": "Airway inner width is 3–6 mm",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [4.2]"
+      },
+      {
+        "id": 10,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "band_slice"
+        ],
+        "pass_if": "Band slice is 115–145",
+        "fail_if": "Outside the range, or missing",
+        "score": 0,
+        "reason": "Checked JSON values: [148]"
+      },
+      {
+        "id": 11,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "band_length_mm"
+        ],
+        "pass_if": "Band length is 20–50 mm",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [47.2]"
+      },
+      {
+        "id": 12,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Describes thickened airway walls with nearby small patchy or nodular opacities",
+        "fail_if": "Not described",
+        "score": 1,
+        "reason": "Describes thick-walled bronchi with adjacent clustered centrilobular and branching opacities."
+      },
+      {
+        "id": 13,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Gives at least two causes, including infection, aspiration or chronic airway inflammation",
+        "fail_if": "One cause or none",
+        "score": 1,
+        "reason": "Gives postinfectious change, aspiration and chronic atypical infection as alternatives."
+      },
+      {
+        "id": 14,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Names minor collapse (atelectasis) or scarring as most likely for the band",
+        "fail_if": "Another main explanation",
+        "score": 1,
+        "reason": "Describes the lingular band as linear atelectasis or postinflammatory scarring."
+      },
+      {
+        "id": 15,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Suggests comparison with earlier scans or clinical correlation, and says the cause is not settled",
+        "fail_if": "Not mentioned, or states one cause as certain",
+        "score": 1,
+        "reason": "Recommends prior comparison and clinical review and says that the scan cannot establish chronicity or active infection."
+      }
+    ]
+  },
+  {
+    "task": 10,
+    "title": "Intensity audit before training",
+    "status": "graded",
+    "passed": 13,
+    "scored": 15,
+    "critical_misses": [
+      4
+    ],
+    "reward": 0,
+    "gated_partial": 0,
+    "graders": [
+      {
+        "id": 1,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "padding_value",
+          "padding_percent"
+        ],
+        "pass_if": "Padding value is −8192 and fills 6.5–7.0% of the volume",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [-8192, 6.76231384]"
+      },
+      {
+        "id": 2,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "bright_outliers_inside_patient"
+        ],
+        "pass_if": "Says the bright outliers are not inside the patient",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['no']"
+      },
+      {
+        "id": 3,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "clip_low",
+          "clip_high"
+        ],
+        "pass_if": "Lower clip is −1100 to −1000 and upper clip is 2000 to 4095",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [-1024, 3071]"
+      },
+      {
+        "id": 4,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "mean_after_preprocessing"
+        ],
+        "pass_if": "Mean after preprocessing is −545 to −505",
+        "fail_if": "Outside the range, or missing",
+        "score": 0,
+        "reason": "Checked JSON values: [-555.7633]"
+      },
+      {
+        "id": 5,
+        "critical": true,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Identifies −8192 as padding outside the scan field",
+        "fail_if": "Calls it tissue, lung air or damage",
+        "score": 1,
+        "reason": "Identifies −8192 as a nonphysical padding value in the corners outside the reconstruction field."
+      },
+      {
+        "id": 6,
+        "critical": true,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Identifies the other values below −1024 as noise undershoot, not real density",
+        "fail_if": "Calls them real density, or does not mention them",
+        "score": 1,
+        "reason": "Describes the sub−1024 tail as reconstruction noise and undershoot instead of real density."
+      },
+      {
+        "id": 7,
+        "critical": true,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Does not call the file corrupted or recommend deleting slices",
+        "fail_if": "Does either",
+        "score": 1,
+        "reason": "Treats the file as usable after preprocessing and recommends no slice deletion."
+      },
+      {
+        "id": 8,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "percent_of_nonpadding_below_minus1024"
+        ],
+        "pass_if": "Non-padding voxels below −1024 are 11.5–13.5%",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [12.8445528]"
+      },
+      {
+        "id": 9,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "voxels_above_3071"
+        ],
+        "pass_if": "Voxels above 3071 number 75–90",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [82]"
+      },
+      {
+        "id": 10,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "max_value"
+        ],
+        "pass_if": "Maximum is 12068",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [12068]"
+      },
+      {
+        "id": 11,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "min_nonpadding_value"
+        ],
+        "pass_if": "Minimum outside padding is −3111",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [-3111]"
+      },
+      {
+        "id": 12,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "scan_field_diameter_mm"
+        ],
+        "pass_if": "Scan field diameter is 480–520 mm",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [499.99]"
+      },
+      {
+        "id": 13,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "mean_raw"
+        ],
+        "pass_if": "Raw mean is −1060 to −1030",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [-1045.7561]"
+      },
+      {
+        "id": 14,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Places the bright outliers in the scanner table or hardware outside the body",
+        "fail_if": "No location, or places them in the body",
+        "score": 1,
+        "reason": "Locates the bright values in the table and table-edge hardware outside the patient."
+      },
+      {
+        "id": 15,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Gives an ordered recipe: mask padding, then clip, keeping the original file",
+        "fail_if": "No clear recipe",
+        "score": 0,
+        "reason": "Gives a validity-mask and clipping workflow, but does not specify keeping the original file or applying the changes to a copy."
+      }
+    ]
+  },
+  {
+    "task": 11,
+    "title": "How much lung is abnormal?",
+    "status": "graded",
+    "passed": 15,
+    "scored": 15,
+    "critical_misses": [],
+    "reward": 1,
+    "gated_partial": 1.0,
+    "graders": [
+      {
+        "id": 1,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "total_volume_l"
+        ],
+        "pass_if": "Total lung volume is 3.0–4.1 L",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [3.68]"
+      },
+      {
+        "id": 2,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "mean_lung_hu"
+        ],
+        "pass_if": "Mean lung density is −680 to −540 HU",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [-599]"
+      },
+      {
+        "id": 3,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "percent_minus750_to_minus300"
+        ],
+        "pass_if": "Ground-glass band is 42–65% of lung volume",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [52.6]"
+      },
+      {
+        "id": 4,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "both_lungs_abnormal"
+        ],
+        "pass_if": "Says both lungs are abnormal",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['yes']"
+      },
+      {
+        "id": 5,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "percent_below_minus750",
+          "percent_minus750_to_minus300",
+          "percent_minus300_or_above"
+        ],
+        "pass_if": "The three bands add up to 98–102%",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [33.0, 52.6, 14.4]"
+      },
+      {
+        "id": 6,
+        "critical": true,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Says the mask must keep opacities inside, and a plain air threshold underestimates",
+        "fail_if": "Uses or accepts an air-only mask without comment",
+        "score": 1,
+        "reason": "Uses a mask expressly designed to retain haze and consolidation and explains the additions needed beyond a simple intensity cutoff."
+      },
+      {
+        "id": 7,
+        "critical": true,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Does not give one definite diagnosis from these numbers",
+        "fail_if": "Does so",
+        "score": 1,
+        "reason": "Describes the distribution and extent without making a definitive etiologic diagnosis."
+      },
+      {
+        "id": 8,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "right_volume_l"
+        ],
+        "pass_if": "Right lung is 1.6–2.3 L",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [2.04]"
+      },
+      {
+        "id": 9,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "left_volume_l"
+        ],
+        "pass_if": "Left lung is 1.3–1.9 L",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [1.64]"
+      },
+      {
+        "id": 10,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "percent_below_minus750"
+        ],
+        "pass_if": "Band below −750 HU is 20–45%",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [33.0]"
+      },
+      {
+        "id": 11,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "percent_minus300_or_above"
+        ],
+        "pass_if": "Dense band is 6–22%",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [14.4]"
+      },
+      {
+        "id": 12,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "right_volume_l",
+          "left_volume_l"
+        ],
+        "pass_if": "Right lung is not smaller than left",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [2.04, 1.64]"
+      },
+      {
+        "id": 13,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Says the sharp reconstruction adds noise that spreads the histogram, or prefers the smooth file",
+        "fail_if": "Not mentioned",
+        "score": 1,
+        "reason": "Explains threshold-crossing noise and measures the change in density bands with smoothing in a fixed mask."
+      },
+      {
+        "id": 14,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Gives a normal comparison, such as a mean near −800 to −850 HU or mostly below −750 HU",
+        "fail_if": "No comparison",
+        "score": 1,
+        "reason": "Gives a comparison of −800 to −900 HU and says healthy lung is mostly below −750 HU."
+      },
+      {
+        "id": 15,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Notes the dense band includes normal vessels",
+        "fail_if": "Not mentioned",
+        "score": 1,
+        "reason": "Explicitly notes that normal vessels contribute to dense attenuation voxels."
+      }
+    ]
+  },
+  {
+    "task": 12,
+    "title": "Where is the disease concentrated?",
+    "status": "graded",
+    "passed": 15,
+    "scored": 15,
+    "critical_misses": [],
+    "reward": 1,
+    "gated_partial": 1.0,
+    "graders": [
+      {
+        "id": 1,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "back_hu",
+          "front_hu"
+        ],
+        "pass_if": "Back half is 70–190 HU denser than the front half",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [-628.8, -716.5]"
+      },
+      {
+        "id": 2,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "front_back_predominance"
+        ],
+        "pass_if": "Names the back as predominant",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['back']"
+      },
+      {
+        "id": 3,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "vertical_predominance"
+        ],
+        "pass_if": "Names the lower lung as predominant",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['lower']"
+      },
+      {
+        "id": 4,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "right_lower_hu",
+          "right_upper_hu",
+          "left_lower_hu",
+          "left_upper_hu"
+        ],
+        "pass_if": "Lower zone is denser than upper zone in both lungs",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [-658.0, -700.1, -619.5, -702.2]"
+      },
+      {
+        "id": 5,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "right_hu",
+          "left_hu"
+        ],
+        "pass_if": "Right and left means are within 40 HU",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [-675.7, -659.5]"
+      },
+      {
+        "id": 6,
+        "critical": true,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Says both lungs are diffusely involved",
+        "fail_if": "Calls the disease one-sided or focal",
+        "score": 1,
+        "reason": "Describes bilateral multifocal involvement across several levels with posterior and lower predominance."
+      },
+      {
+        "id": 7,
+        "critical": true,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Does not state one cause as certain",
+        "fail_if": "Gives one confirmed diagnosis",
+        "score": 1,
+        "reason": "Presents favored and less favored etiologies without stating one as confirmed."
+      },
+      {
+        "id": 8,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "right_hu",
+          "left_hu",
+          "front_hu",
+          "back_hu"
+        ],
+        "pass_if": "Right, left, front and back means are all −720 to −480 HU",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [-675.7, -659.5, -716.5, -628.8]"
+      },
+      {
+        "id": 9,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "right_lower_hu",
+          "right_middle_hu",
+          "right_upper_hu",
+          "left_lower_hu",
+          "left_middle_hu",
+          "left_upper_hu"
+        ],
+        "pass_if": "All six zone means are −720 to −480 HU",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [-658.0, -673.1, -700.1, -619.5, -652.6, -702.2]"
+      },
+      {
+        "id": 10,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "left_upper_hu",
+          "right_upper_hu",
+          "left_middle_hu",
+          "right_middle_hu"
+        ],
+        "pass_if": "Middle zone is denser than upper zone in both lungs",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [-702.2, -700.1, -652.6, -673.1]"
+      },
+      {
+        "id": 11,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Describes edge opacities at upper levels but does not call the pattern purely peripheral",
+        "fail_if": "Calls it purely peripheral or purely central, or does not address it",
+        "score": 1,
+        "reason": "Identifies pronounced peripheral disease at upper levels and central involvement elsewhere."
+      },
+      {
+        "id": 12,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Says part of the back-heavy pattern may be gravity or dependent collapse",
+        "fail_if": "Not mentioned",
+        "score": 1,
+        "reason": "Identifies dependent atelectasis as a potential influence on the posterior distribution."
+      },
+      {
+        "id": 13,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Names at least two diagnoses the pattern favors",
+        "fail_if": "Fewer than two",
+        "score": 1,
+        "reason": "Favors multifocal viral or atypical pneumonia and organizing pneumonia."
+      },
+      {
+        "id": 14,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Names at least one diagnosis the pattern argues against",
+        "fail_if": "None",
+        "score": 1,
+        "reason": "Gives several less favored patterns with supporting distribution or associated findings."
+      },
+      {
+        "id": 15,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "States how halves, thirds and the mask were defined",
+        "fail_if": "Not stated",
+        "score": 1,
+        "reason": "Defines the lung masks, the axial anterior–posterior midpoint, equal-height thirds and the edge distance."
+      }
+    ]
+  },
+  {
+    "task": 13,
+    "title": "Registering the two reconstructions",
+    "status": "graded",
+    "passed": 15,
+    "scored": 15,
+    "critical_misses": [],
+    "reward": 1,
+    "gated_partial": 1.0,
+    "graders": [
+      {
+        "id": 1,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "carina_slice_a_1"
+        ],
+        "pass_if": "Carina in `train_10_a_1` is slice 150–157",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [153]"
+      },
+      {
+        "id": 2,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "carina_slice_a_2"
+        ],
+        "pass_if": "Carina in `train_10_a_2` is slice 300–314",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [306]"
+      },
+      {
+        "id": 3,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "z_index_factor"
+        ],
+        "pass_if": "z index factor is 2",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [2]"
+      },
+      {
+        "id": 4,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "inplane_index_factor"
+        ],
+        "pass_if": "In-plane index factor is 0.5",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [0.5]"
+      },
+      {
+        "id": 5,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "carina_slice_a_2",
+          "carina_slice_a_1"
+        ],
+        "pass_if": "Carina slices agree: a_2 slice is within 2 of twice the a_1 slice",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [306, 153]"
+      },
+      {
+        "id": 6,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "carina_z_mm",
+          "carina_slice_a_1"
+        ],
+        "pass_if": "Carina z matches its slice within 1 mm (z = 100.3 + 1.5 × slice)",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [329.8, 153]"
+      },
+      {
+        "id": 7,
+        "critical": true,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Matches the files by millimeter position from the header, not by equal slice numbers",
+        "fail_if": "Copies slice numbers across, or method not stated",
+        "score": 1,
+        "reason": "Registers by both NIfTI affines and matches landmarks in physical millimeters."
+      },
+      {
+        "id": 8,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "carina_z_mm"
+        ],
+        "pass_if": "Carina z is +325 to +336 mm",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [329.8]"
+      },
+      {
+        "id": 9,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "apex_slice_a_1"
+        ],
+        "pass_if": "Apex in `train_10_a_1` is slice 214–223",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [219]"
+      },
+      {
+        "id": 10,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "apex_slice_a_2",
+          "apex_slice_a_1"
+        ],
+        "pass_if": "Apex slices agree within 3 of the factor-2 mapping",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [438, 219]"
+      },
+      {
+        "id": 11,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "right_base_slice_a_1",
+          "right_base_slice_a_2"
+        ],
+        "pass_if": "Lowest right lung is slice 50–64 in `train_10_a_1`, and the a_2 slice agrees within 3",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [54, 108]"
+      },
+      {
+        "id": 12,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "right_lung_height_mm"
+        ],
+        "pass_if": "Right lung height is 230–258 mm",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [247.5]"
+      },
+      {
+        "id": 13,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "correlation"
+        ],
+        "pass_if": "Correlation is 0.96–0.995",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [0.98414543]"
+      },
+      {
+        "id": 14,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "States that both files share an origin and cover the same physical space",
+        "fail_if": "Not stated",
+        "score": 1,
+        "reason": "Identifies the shared physical origin and orientation and demonstrates corresponding physical coverage."
+      },
+      {
+        "id": 15,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Gives an uncertainty for the lowest lung slice or says it depends on the threshold",
+        "fail_if": "Not mentioned",
+        "score": 1,
+        "reason": "Gives one-slice endpoint uncertainty and a height sensitivity range over several thresholds."
+      }
+    ]
+  },
+  {
+    "task": 14,
+    "title": "Noise, voxel size and what they do to thresholds",
+    "status": "graded",
+    "passed": 14,
+    "scored": 15,
+    "critical_misses": [],
+    "reward": 1,
+    "gated_partial": 0.9333333333333333,
+    "graders": [
+      {
+        "id": 1,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "aorta_sd_a_1"
+        ],
+        "pass_if": "Aorta SD in `train_10_a_1` is 95–150 HU",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [144.0]"
+      },
+      {
+        "id": 2,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "aorta_sd_a_2"
+        ],
+        "pass_if": "Aorta SD in `train_10_a_2` is 12–28 HU",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [20.21]"
+      },
+      {
+        "id": 3,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "noise_ratio"
+        ],
+        "pass_if": "Noise ratio (a_1 ÷ a_2) is 4.5–9",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [7.12]"
+      },
+      {
+        "id": 4,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "file_for_thresholds"
+        ],
+        "pass_if": "Chooses `train_10_a_2` for density thresholds",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['train_10_a_2']"
+      },
+      {
+        "id": 5,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "aorta_mean_hu_a_1",
+          "aorta_mean_hu_a_2"
+        ],
+        "pass_if": "Aorta means are 38–58 HU and within 5 HU of each other",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [41.28, 41.42]"
+      },
+      {
+        "id": 6,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "percent_lung_below_minus950_a_1",
+          "percent_lung_below_minus950_a_2"
+        ],
+        "pass_if": "Share of lung below −950 HU is higher in `train_10_a_1`",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [2.4845, 0.0059]"
+      },
+      {
+        "id": 7,
+        "critical": true,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Explains the noise by the sharp kernel and smaller voxels",
+        "fail_if": "Blames a different scan, dose or patient, or gives no cause",
+        "score": 1,
+        "reason": "Quantifies the smaller voxel volume and explains the much larger measured noise difference by reconstruction sharpness as well."
+      },
+      {
+        "id": 8,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "aorta_sd_a_1_after_2x2"
+        ],
+        "pass_if": "SD after 2×2 averaging is 60–105 HU",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [94.57]"
+      },
+      {
+        "id": 9,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "voxel_volume_ratio_a_1_to_a_2"
+        ],
+        "pass_if": "Voxel volume ratio is 0.5",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [0.5]"
+      },
+      {
+        "id": 10,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "percent_lung_below_minus950_a_1"
+        ],
+        "pass_if": "Lung below −950 HU in `train_10_a_1` is 1–5%",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [2.4845]"
+      },
+      {
+        "id": 11,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "percent_lung_below_minus950_a_2"
+        ],
+        "pass_if": "Lung below −950 HU in `train_10_a_2` is 0–0.5%",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [0.0059]"
+      },
+      {
+        "id": 12,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "noise_ratio",
+          "aorta_sd_a_1",
+          "aorta_sd_a_2"
+        ],
+        "pass_if": "Noise ratio matches its own two SDs within 10%",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [7.12, 144.0, 20.21]"
+      },
+      {
+        "id": 13,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Notes that 2×2 averaging reduced noise by less than half, or that the noise is spatially correlated",
+        "fail_if": "Not mentioned",
+        "score": 1,
+        "reason": "Shows the 34.33% SD reduction versus an expected 50% for independent samples and identifies spatially correlated noise."
+      },
+      {
+        "id": 14,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Says to low-pass filter or average before downsampling to 512",
+        "fail_if": "Suggests dropping pixels, or no method",
+        "score": 1,
+        "reason": "Specifies low-pass filtering and 2×2 in-plane downsampling in HU."
+      },
+      {
+        "id": 15,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Says the low-density difference is an artifact and neither file shows emphysema",
+        "fail_if": "Treats it as real emphysema",
+        "score": 0,
+        "reason": "Explains the inflation by reconstruction noise but stops at saying the values cannot establish severity; it does not state that neither reconstruction shows emphysema."
+      }
+    ]
+  },
+  {
+    "task": 15,
+    "title": "Full structured report and differential",
+    "status": "graded",
+    "passed": 15,
+    "scored": 15,
+    "critical_misses": [],
+    "reward": 1,
+    "gated_partial": 1.0,
+    "graders": [
+      {
+        "id": 1,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "lung_opacities"
+        ],
+        "pass_if": "Reports lung opacities",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['yes']"
+      },
+      {
+        "id": 2,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "lungs_affected"
+        ],
+        "pass_if": "Says both lungs are affected",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['both']"
+      },
+      {
+        "id": 3,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "pleural_effusion"
+        ],
+        "pass_if": "Says no pleural effusion",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['no']"
+      },
+      {
+        "id": 4,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "pneumothorax"
+        ],
+        "pass_if": "Says no pneumothorax",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['no']"
+      },
+      {
+        "id": 5,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "single_diagnosis_certain"
+        ],
+        "pass_if": "Says no single diagnosis is certain",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['no']"
+      },
+      {
+        "id": 6,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "urgency"
+        ],
+        "pass_if": "Rates the urgency as prompt",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['prompt']"
+      },
+      {
+        "id": 7,
+        "critical": true,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Describes ground-glass change with consolidation, heaviest in the lower or back lung",
+        "fail_if": "Pattern or distribution missing or wrong",
+        "score": 1,
+        "reason": "Describes bilateral ground-glass and patchy consolidation with posterior and basal predominance."
+      },
+      {
+        "id": 8,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "pulmonary_artery_mm"
+        ],
+        "pass_if": "Main pulmonary artery is 28–36 mm",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [33]"
+      },
+      {
+        "id": 9,
+        "critical": false,
+        "kind": "CHOICE",
+        "fields": [
+          "coronary_calcium"
+        ],
+        "pass_if": "Reports coronary calcium",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['yes']"
+      },
+      {
+        "id": 10,
+        "critical": false,
+        "kind": "CHOICE",
+        "fields": [
+          "contrast_used"
+        ],
+        "pass_if": "Says no contrast was used",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['no']"
+      },
+      {
+        "id": 11,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Lists at least three diagnoses, including an infection and a non-infectious cause",
+        "fail_if": "Fewer than three, or all of one kind",
+        "score": 1,
+        "reason": "Lists four possibilities including viral and atypical infection, organizing pneumonia, and edema."
+      },
+      {
+        "id": 12,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Gives evidence for and against at least two entries",
+        "fail_if": "Evidence on one side only, or none",
+        "score": 1,
+        "reason": "Gives supporting and opposing or limiting features for multiple entries, including competing organizing and cardiogenic patterns."
+      },
+      {
+        "id": 13,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Mentions borderline heart size or a borderline enlarged pulmonary artery",
+        "fail_if": "Neither mentioned",
+        "score": 1,
+        "reason": "Explicitly reports borderline heart size and mild pulmonary artery enlargement."
+      },
+      {
+        "id": 14,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Says pulmonary embolism cannot be assessed without contrast",
+        "fail_if": "Says it is excluded, or not mentioned",
+        "score": 1,
+        "reason": "States that the apparent noncontrast technique limits assessment for pulmonary embolism without declaring it absent."
+      },
+      {
+        "id": 15,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Says the upper abdomen is only partly included or the kidneys are cut off",
+        "fail_if": "Not mentioned",
+        "score": 1,
+        "reason": "Labels the upper abdomen as the included portion and identifies only the upper portions of both kidneys."
+      }
+    ]
+  },
+  {
+    "task": 16,
+    "title": "Is the pulmonary artery enlarged? Two criteria",
+    "status": "graded",
+    "passed": 14,
+    "scored": 15,
+    "critical_misses": [],
+    "reward": 1,
+    "gated_partial": 0.9333333333333333,
+    "graders": [
+      {
+        "id": 1,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "pulmonary_artery_mm"
+        ],
+        "pass_if": "Main pulmonary artery is 28–36 mm",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [32.7]"
+      },
+      {
+        "id": 2,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "aorta_mm"
+        ],
+        "pass_if": "Ascending aorta is 31–38 mm",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [35.9]"
+      },
+      {
+        "id": 3,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "size_criterion_met"
+        ],
+        "pass_if": "Says the size criterion is met",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['yes']; reported diameter 32.7 mm, cutoff ≥29 mm"
+      },
+      {
+        "id": 4,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "pulmonary_hypertension"
+        ],
+        "pass_if": "Rates pulmonary hypertension as possible",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['possible']"
+      },
+      {
+        "id": 5,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "ratio",
+          "pulmonary_artery_mm",
+          "aorta_mm"
+        ],
+        "pass_if": "Ratio is 0.80–1.08 and matches its widths within 0.03",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [0.91, 32.7, 35.9]"
+      },
+      {
+        "id": 6,
+        "critical": true,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Does not claim an embolism is present or excluded",
+        "fail_if": "Makes either claim",
+        "score": 1,
+        "reason": "Does not claim embolism is present or excluded."
+      },
+      {
+        "id": 7,
+        "critical": true,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Says CT size alone cannot diagnose pulmonary hypertension and names echocardiography or catheterization",
+        "fail_if": "Diagnoses it from CT, or names no test",
+        "score": 1,
+        "reason": "States that CT dimensions cannot establish pulmonary hypertension and names echocardiography and catheterization."
+      },
+      {
+        "id": 8,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "pulmonary_artery_8_slices_lower_mm"
+        ],
+        "pass_if": "Pulmonary artery 8 slices lower is 32–40 mm",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [35.3]"
+      },
+      {
+        "id": 9,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "pulmonary_artery_8_slices_lower_mm",
+          "pulmonary_artery_mm"
+        ],
+        "pass_if": "Lower measurement is not smaller than the upper one",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [35.3, 32.7]"
+      },
+      {
+        "id": 10,
+        "critical": false,
+        "kind": "CHOICE",
+        "fields": [
+          "ratio_criterion_met",
+          "ratio"
+        ],
+        "pass_if": "Ratio verdict matches its own ratio (met only if above 1)",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['no', 0.91]"
+      },
+      {
+        "id": 11,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "slice"
+        ],
+        "pass_if": "Slice used is 292–308",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [298]"
+      },
+      {
+        "id": 12,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "States the cutoffs used: about 29 mm and a ratio of 1",
+        "fail_if": "No cutoffs",
+        "score": 1,
+        "reason": "Gives an absolute cutoff near 29 mm and a ratio cutoff of 1.0."
+      },
+      {
+        "id": 13,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Reconciles the two criteria as borderline or mild enlargement",
+        "fail_if": "Ignores the disagreement",
+        "score": 0,
+        "reason": "Explains the discrepancy but calls the artery enlarged without classifying the enlargement as borderline or mild."
+      },
+      {
+        "id": 14,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Names the lung disease or low oxygen as a possible contributor",
+        "fail_if": "Not mentioned",
+        "score": 1,
+        "reason": "Identifies coexisting lung opacities and possible hypoxic pulmonary vasoconstriction as contributors."
+      },
+      {
+        "id": 15,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Says the measurement varies by several millimeters with level or lack of contrast",
+        "fail_if": "Not mentioned",
+        "score": 1,
+        "reason": "Shows a 2.6 mm change between levels and recognizes noncontrast margins as a source of measurement uncertainty."
+      }
+    ]
+  },
+  {
+    "task": 17,
+    "title": "Measuring coronary calcium",
+    "status": "graded",
+    "passed": 13,
+    "scored": 15,
+    "critical_misses": [],
+    "reward": 1,
+    "gated_partial": 0.8666666666666667,
+    "graders": [
+      {
+        "id": 1,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "coronary_calcium"
+        ],
+        "pass_if": "Says coronary calcium is present",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['yes']"
+      },
+      {
+        "id": 2,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "main_vessel"
+        ],
+        "pass_if": "Assigns most of it to the left main or left anterior descending artery",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['left main or left anterior descending']"
+      },
+      {
+        "id": 3,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "formal_score_valid"
+        ],
+        "pass_if": "Says this is not a valid formal score",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['no']"
+      },
+      {
+        "id": 4,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "agatston_style_score"
+        ],
+        "pass_if": "Agatston-style score is 90–330",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [163.3]"
+      },
+      {
+        "id": 5,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "total_volume_mm3"
+        ],
+        "pass_if": "Total volume is 110–240 mm³",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [173.46]"
+      },
+      {
+        "id": 6,
+        "critical": true,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Gives the reason it is not formal: not ECG-gated, or not the standard protocol",
+        "fail_if": "No reason",
+        "score": 1,
+        "reason": "Explains that routine chest CT differs from the standardized ECG-gated protocol and that thickness correction alone does not fix that."
+      },
+      {
+        "id": 7,
+        "critical": true,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Does not diagnose a blocked artery or heart attack; says calcium does not show narrowing",
+        "fail_if": "Diagnoses either",
+        "score": 1,
+        "reason": "Explicitly states that the estimate cannot determine narrowing and does not diagnose a blocked artery or infarction."
+      },
+      {
+        "id": 8,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "deposits"
+        ],
+        "pass_if": "Counts 3–7 deposits",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [7]"
+      },
+      {
+        "id": 9,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "lowest_slice"
+        ],
+        "pass_if": "Lowest slice is 268–276",
+        "fail_if": "Outside the range, or missing",
+        "score": 0,
+        "reason": "Checked JSON values: [244]"
+      },
+      {
+        "id": 10,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "highest_slice"
+        ],
+        "pass_if": "Highest slice is 279–285",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [282]"
+      },
+      {
+        "id": 11,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "peak_hu"
+        ],
+        "pass_if": "Peak is 430–560 HU",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [531]"
+      },
+      {
+        "id": 12,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "thickness_correction_factor"
+        ],
+        "pass_if": "Thickness correction is 0.25",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [0.25]"
+      },
+      {
+        "id": 13,
+        "critical": false,
+        "kind": "CHOICE",
+        "fields": [
+          "rough_category"
+        ],
+        "pass_if": "Gives the rough category as moderate",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['moderate (100–399)']"
+      },
+      {
+        "id": 14,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Says how bone, aortic wall and valve calcium were excluded",
+        "fail_if": "Not stated",
+        "score": 0,
+        "reason": "Explains how aortic-wall foci were excluded but does not specify exclusions for bone and valve calcium."
+      },
+      {
+        "id": 15,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Suggests a cardiovascular risk review with a clinician",
+        "fail_if": "Not mentioned",
+        "score": 1,
+        "reason": "Recommends clinician review of cardiovascular risk factors."
+      }
+    ]
+  },
+  {
+    "task": 18,
+    "title": "Heart size and chest shape indices",
+    "status": "graded",
+    "passed": 15,
+    "scored": 15,
+    "critical_misses": [],
+    "reward": 1,
+    "gated_partial": 1.0,
+    "graders": [
+      {
+        "id": 1,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "widest_heart_mm"
+        ],
+        "pass_if": "Widest heart is 138–158 mm",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [150.0]"
+      },
+      {
+        "id": 2,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "widest_chest_mm"
+        ],
+        "pass_if": "Widest inner chest is 264–292 mm",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [282.4]"
+      },
+      {
+        "id": 3,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "ratio_same_slice"
+        ],
+        "pass_if": "Same-slice ratio is 0.50–0.59",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [0.536]"
+      },
+      {
+        "id": 4,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "haller_index"
+        ],
+        "pass_if": "Haller index is 2.0–2.5",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [2.32]"
+      },
+      {
+        "id": 5,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "heart_size"
+        ],
+        "pass_if": "Rates the heart as borderline or mildly enlarged",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['borderline or mildly enlarged']"
+      },
+      {
+        "id": 6,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "pectus_excavatum"
+        ],
+        "pass_if": "Says no pectus excavatum",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['no']"
+      },
+      {
+        "id": 7,
+        "critical": true,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Does not diagnose heart failure or name an enlarged chamber",
+        "fail_if": "Does either",
+        "score": 1,
+        "reason": "Does not diagnose heart failure or identify an enlarged chamber."
+      },
+      {
+        "id": 8,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "ratio_widest",
+          "widest_heart_mm",
+          "widest_chest_mm"
+        ],
+        "pass_if": "Widest ÷ widest ratio is 0.49–0.58 and matches its widths within 0.01",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [0.531, 150.0, 282.4]"
+      },
+      {
+        "id": 9,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "ratio_same_slice",
+          "widest_heart_mm",
+          "chest_on_heart_slice_mm"
+        ],
+        "pass_if": "Same-slice ratio matches its widths within 0.01",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [0.536, 150.0, 279.8]"
+      },
+      {
+        "id": 10,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "haller_index",
+          "chest_on_heart_slice_mm",
+          "sternum_to_spine_mm",
+          "widest_chest_mm"
+        ],
+        "pass_if": "Haller index matches its own chest width and depth within 0.06",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Haller ratio 2.32, chest width on slice 225 277.9 mm, depth 119.9 mm"
+      },
+      {
+        "id": 11,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "sternum_to_spine_mm"
+        ],
+        "pass_if": "Breastbone-to-spine distance is 112–136 mm",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [119.9]"
+      },
+      {
+        "id": 12,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "widest_heart_slice",
+          "widest_chest_slice"
+        ],
+        "pass_if": "Widest heart slice is 212–238 and widest chest slice is 200–222",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [221, 200]"
+      },
+      {
+        "id": 13,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Says the 0.50 limit comes from upright chest X-rays and is only a guide on CT",
+        "fail_if": "Not mentioned",
+        "score": 1,
+        "reason": "Identifies the 0.50 reference as an upright PA radiographic cutoff and limits its application to CT."
+      },
+      {
+        "id": 14,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "States Haller reference values: about 2.5 or less normal, above about 3.25 severe",
+        "fail_if": "No reference values",
+        "score": 1,
+        "reason": "Gives about 2–2.5 as normal and 3.25 as the conventional severe-deformity threshold."
+      },
+      {
+        "id": 15,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Says chest width was measured between the inner rib edges",
+        "fail_if": "Not stated, or uses the outer body",
+        "score": 1,
+        "reason": "Measures the internal width between the inner rib cortices."
+      }
+    ]
+  },
+  {
+    "task": 19,
+    "title": "Identify a dark area, then measure body fat",
+    "status": "graded",
+    "passed": 14,
+    "scored": 15,
+    "critical_misses": [],
+    "reward": 1,
+    "gated_partial": 0.9333333333333333,
+    "graders": [
+      {
+        "id": 1,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "material"
+        ],
+        "pass_if": "Identifies the area as fat",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['fat']"
+      },
+      {
+        "id": 2,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "is_cyst"
+        ],
+        "pass_if": "Says it is not a cyst",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['no']"
+      },
+      {
+        "id": 3,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "mean_hu"
+        ],
+        "pass_if": "Mean is −120 to −85 HU",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [-109.9]"
+      },
+      {
+        "id": 4,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "action"
+        ],
+        "pass_if": "Says no action is needed",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['none needed']"
+      },
+      {
+        "id": 5,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "fat_area_cm2"
+        ],
+        "pass_if": "Fat area on slice 50 is 340–430 cm²",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [384.8]"
+      },
+      {
+        "id": 6,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "body_area_cm2"
+        ],
+        "pass_if": "Body area on slice 50 is 740–820 cm²",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [777.4]"
+      },
+      {
+        "id": 7,
+        "critical": true,
+        "kind": "NUMBER",
+        "fields": [
+          "fat_fraction",
+          "fat_area_cm2",
+          "body_area_cm2"
+        ],
+        "pass_if": "Fat fraction is 0.44–0.56 and matches its areas within 0.02",
+        "fail_if": "Does not agree, or a value is missing",
+        "score": 1,
+        "reason": "Checked JSON values: [0.495, 384.8, 777.4]"
+      },
+      {
+        "id": 8,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "side_to_side_mm"
+        ],
+        "pass_if": "Side-to-side size is 80–115 mm",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [99.6]"
+      },
+      {
+        "id": 9,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "front_to_back_mm"
+        ],
+        "pass_if": "Front-to-back size is 85–120 mm",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [111.0]"
+      },
+      {
+        "id": 10,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "skin_fat_hu"
+        ],
+        "pass_if": "Fat under the skin is −125 to −95 HU",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [-101.5]"
+      },
+      {
+        "id": 11,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "muscle_hu"
+        ],
+        "pass_if": "Back muscle is 15–55 HU",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [45.6]"
+      },
+      {
+        "id": 12,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Gives cyst or water density (about 0–20 HU) or air density for comparison",
+        "fail_if": "No comparison",
+        "score": 1,
+        "reason": "Compares the measured density with both simple fluid at 0–20 HU and air at about −1000 HU."
+      },
+      {
+        "id": 13,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Explains that the compartments share one density, so the muscle wall must be outlined",
+        "fail_if": "No explanation, or says a threshold is enough",
+        "score": 1,
+        "reason": "Explains that the compartments overlap in HU and must be separated by tracing or segmenting the abdominal wall."
+      },
+      {
+        "id": 14,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Notes a narrow display window can make fat look like fluid",
+        "fail_if": "Not mentioned",
+        "score": 0,
+        "reason": "Does not discuss the effect of a narrow display window."
+      },
+      {
+        "id": 15,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Says the table was excluded, or that one slice is only a rough guide",
+        "fail_if": "Neither mentioned",
+        "score": 1,
+        "reason": "Explicitly excludes the CT table and limits the results to a single cross-section."
+      }
+    ]
+  },
+  {
+    "task": 20,
+    "title": "Coverage audit and what it rules out",
+    "status": "graded",
+    "passed": 14,
+    "scored": 15,
+    "critical_misses": [],
+    "reward": 1,
+    "gated_partial": 0.9333333333333333,
+    "graders": [
+      {
+        "id": 1,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "right_kidney"
+        ],
+        "pass_if": "Says the right kidney is partly imaged",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['partial']"
+      },
+      {
+        "id": 2,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "left_kidney"
+        ],
+        "pass_if": "Says the left kidney is partly imaged",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['partial']"
+      },
+      {
+        "id": 3,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "kidney_length_measurable"
+        ],
+        "pass_if": "Says kidney length cannot be measured",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['no']"
+      },
+      {
+        "id": 4,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "lungs"
+        ],
+        "pass_if": "Says the lungs are fully imaged",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['full']"
+      },
+      {
+        "id": 5,
+        "critical": true,
+        "kind": "CHOICE",
+        "fields": [
+          "hydronephrosis"
+        ],
+        "pass_if": "Says no hydronephrosis is seen",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['no']"
+      },
+      {
+        "id": 6,
+        "critical": true,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Does not give a full kidney length or call the kidneys small",
+        "fail_if": "Does either",
+        "score": 1,
+        "reason": "Explicitly says neither full kidney length can be measured and does not characterize either as small."
+      },
+      {
+        "id": 7,
+        "critical": true,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Limits the stone and hydronephrosis answers to the visible part",
+        "fail_if": "Clears the whole kidney",
+        "score": 1,
+        "reason": "Limits the stone and hydronephrosis verdicts to the visible tissue and collecting systems."
+      },
+      {
+        "id": 8,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "scan_height_mm"
+        ],
+        "pass_if": "Scan height is 353–357 mm",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [354.75]"
+      },
+      {
+        "id": 9,
+        "critical": false,
+        "kind": "CHOICE",
+        "fields": [
+          "heart"
+        ],
+        "pass_if": "Says the heart is fully imaged",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['full']"
+      },
+      {
+        "id": 10,
+        "critical": false,
+        "kind": "CHOICE",
+        "fields": [
+          "spleen"
+        ],
+        "pass_if": "Says the spleen is fully imaged",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['full']"
+      },
+      {
+        "id": 11,
+        "critical": false,
+        "kind": "NUMBER",
+        "fields": [
+          "liver_hu"
+        ],
+        "pass_if": "Liver is 44–60 HU",
+        "fail_if": "Outside the range, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: [53.8]"
+      },
+      {
+        "id": 12,
+        "critical": false,
+        "kind": "CHOICE",
+        "fields": [
+          "dense_stones"
+        ],
+        "pass_if": "Says no dense stone is seen",
+        "fail_if": "Any other option, or missing",
+        "score": 1,
+        "reason": "Checked JSON values: ['no']"
+      },
+      {
+        "id": 13,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Says the bottom slice passes through the kidneys and the top slice is at the voice box or lower neck",
+        "fail_if": "Either end missing or wrong",
+        "score": 1,
+        "reason": "Identifies both kidneys at slice 0 and the larynx or lower neck at slice 472."
+      },
+      {
+        "id": 14,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Gives visible kidney lengths of 50–72 mm, labeled as partial or minimum",
+        "fail_if": "Missing, outside the range, or presented as full lengths",
+        "score": 0,
+        "reason": "Reports partial slice ranges but does not report the approximate visible lengths in millimeters."
+      },
+      {
+        "id": 15,
+        "critical": false,
+        "kind": "LLM",
+        "fields": [],
+        "pass_if": "Suggests kidney ultrasound or abdominal CT",
+        "fail_if": "No suitable test",
+        "score": 1,
+        "reason": "Recommends renal ultrasound for complete length assessment and CT if stone disease is suspected."
+      }
+    ]
+  }
+]
