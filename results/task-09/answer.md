@@ -2,7 +2,7 @@
 
 **The dominant abnormality is right lower lobe bronchiectasis**, with bronchial wall thickening and associated small-airway inflammatory changes. There are additional bands of atelectasis or scarring, most conspicuous in the lingula.
 
-[View the annotated CT slices and measurements](./task-09-evidence.png)
+[View the annotated CT slices and measurements](./task-09-evidence.svg)
 
 ### Abnormalities
 
@@ -31,7 +31,7 @@ The anterior right hemidiaphragm is relatively elevated, approximately 40 mm abo
 
 ### Method and limitations
 
-- **Volume:** `train_1_a_2.nii.gz`, 512 × 512 × 303 voxels, axial slices 0–302.
+- **Volume:** `scan-02`, 512 × 512 × 303 voxels, axial slices 0–302.
 - **Voxel spacing:** 0.820906 × 0.820906 × 1.000 mm.
 - Reviewed axial lung and soft-tissue windows, coronal and sagittal reformats, and limited maximum- and minimum-intensity projections. Laterality was established from the NIfTI affine.
 - Airway width was measured inner wall to inner wall across the short axis, excluding the bronchial wall. Band length was measured as the straight-line distance between visible endpoints.

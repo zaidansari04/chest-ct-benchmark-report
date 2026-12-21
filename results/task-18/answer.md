@@ -2,7 +2,7 @@
 
 ## Measurements
 
-I reviewed all 41 axial slices from 200 through 240 of `train_10_a_2.nii.gz`, numbering from zero at the inferior end.
+I reviewed all 41 axial slices from 200 through 240 of `scan-04`, numbering from zero at the inferior end.
 
 | Measurement | Slice | Result |
 |---|---:|---:|
@@ -20,7 +20,7 @@ I reviewed all 41 axial slices from 200 through 240 of `train_10_a_2.nii.gz`, nu
 | Cardiothoracic ratio, same slice | 150.0 ÷ 279.8 | **0.536** |
 | Haller index | 277.9 ÷ 119.9 | **2.32** |
 
-[View annotated CT measurements and width plots](./task-18-evidence.png) · [Download measurements for all 41 slices](./widths.csv)
+[View annotated CT measurements and width plots](./task-18-evidence.svg) · [Download measurements for all 41 slices](./widths.csv)
 
 ## Method and uncertainty
 

@@ -13,7 +13,7 @@
 
 The bridges cross T11–T12, T10–T11, T9–T10 and T8–T9 near slices 50, 77, 102 and 126, respectively. An additional incomplete spur extends toward T7–T8 and is included in the slice range but excluded from the bridge count.
 
-[View the annotated CT images and thickness measurement](./task-04-evidence.png)
+[View the annotated CT images and thickness measurement](./task-04-evidence.svg)
 
 ## Resnick–Niwayama criteria
 

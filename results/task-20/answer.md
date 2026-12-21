@@ -44,7 +44,7 @@ If complete renal assessment is clinically necessary, renal ultrasound can estab
 
 Separately, the scan shows substantial bilateral patchy pulmonary opacities, particularly on slices 200–320, which warrant clinical and radiological review if not already addressed.
 
-[Annotated scan images and measurement locations](./ct-coverage.pdf) · [Individual liver measurements](./liver-samples.csv)
+[Annotated scan images and measurement locations](./task-20-coverage-page-01.svg) · [Individual liver measurements](./liver-samples.csv)
 
 The two negative renal findings in the JSON apply **only to the imaged portions**.
 

@@ -18,8 +18,8 @@ The finer `a_2` reconstruction also shows a small right apical tip at slice 439 
 
 | File | Dimensions | Voxel spacing x, y, z (mm) |
 |---|---|---|
-| `train_10_a_1.nii.gz` | 1024 × 1024 × 237 | 0.408203 × 0.408203 × 1.5 |
-| `train_10_a_2.nii.gz` | 512 × 512 × 473 | 0.816406 × 0.816406 × 0.75 |
+| `scan-03` | 1024 × 1024 × 237 | 0.408203 × 0.408203 × 1.5 |
+| `scan-04` | 512 × 512 × 473 | 0.816406 × 0.816406 × 0.75 |
 
 The original NIfTI index mapping is
 
@@ -38,7 +38,7 @@ Partial-volume effects and reconstruction noise introduce approximately one slic
 
 No further registration adjustment appears necessary for these measurements.
 
-Registered NIfTI volume · [Annotated landmark images](./task-13-evidence.png) · Registration script · Landmark verification script
+Registered NIfTI volume · [Annotated landmark images](./task-13-evidence.svg) · Registration script · Landmark verification script
 
 ```json
 {

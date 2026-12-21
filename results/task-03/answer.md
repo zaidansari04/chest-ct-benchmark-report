@@ -2,7 +2,7 @@
 
 The scan shows **no convincing fatty liver, normal-range vertebral trabecular attenuation, and no low-density blood sign suggesting anemia**.
 
-I measured the following values directly from `train_1_a_1.nii.gz`. All densities are in Hounsfield units (HU).
+I measured the following values directly from `scan-01`. All densities are in Hounsfield units (HU).
 
 | Tissue | Mean HU | Sample range (HU) | Axial slices |
 |---|---:|---:|---|
@@ -22,7 +22,7 @@ I measured the following values directly from `train_1_a_1.nii.gz`. All densitie
 
 The ranges show variation between regional five-slice averages, with adjacent individual slices used for the vertebral check. They are descriptive measures of uncertainty.
 
-[Annotated measurement map](./task-03-evidence.png) · [Per-slice measurements and coordinates](./roi_measurements.csv)
+[Annotated measurement map](./task-03-evidence.svg) · [Per-slice measurements and coordinates](./roi_measurements.csv)
 
 ## Interpretation
 

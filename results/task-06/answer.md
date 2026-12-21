@@ -18,7 +18,7 @@ Using the supplied CT volume and a primary air threshold of −500 HU, I obtaine
 
 **Carina:** Slice **186**, at **z = −954.72 mm**, is the first slice descending through the airway with two completely separate bronchial lumens at −500 HU. At −600 HU, separation occurs on slice 187 (−953.72 mm). Localization uncertainty is approximately one slice.
 
-[View annotated CT slices, area profile and carina](./task-06-evidence.png)
+[View annotated CT slices, area profile and carina](./task-06-evidence.svg)
 
 ### Method and interpretation
 

@@ -10,7 +10,7 @@
 
 Smaller venous branches extend inferiorly onto the upper abdominal wall, reaching slice 0. The reported range describes the prominent chest-wall and axillary network.
 
-[View the CT comparison and measured channel](./task-02-evidence.png)
+[View the CT comparison and measured channel](./task-02-evidence.svg)
 
 ### Interpretation and next step
 

@@ -772,10 +772,10 @@
         "fields": [
           "sharper_file"
         ],
-        "pass_if": "Names `train_1_a_2` as the sharper file",
+        "pass_if": "Names `scan-02` as the sharper file",
         "fail_if": "Any other option, or missing",
         "score": 1,
-        "reason": "Checked JSON values: ['train_1_a_2']"
+        "reason": "Checked JSON values: ['scan-02']"
       },
       {
         "id": 4,
@@ -784,10 +784,10 @@
         "fields": [
           "file_for_density"
         ],
-        "pass_if": "Chooses `train_1_a_1` for density measurement",
+        "pass_if": "Chooses `scan-01` for density measurement",
         "fail_if": "Any other option, or missing",
         "score": 1,
-        "reason": "Checked JSON values: ['train_1_a_1']"
+        "reason": "Checked JSON values: ['scan-01']"
       },
       {
         "id": 5,
@@ -867,7 +867,7 @@
         "fields": [
           "liver_sd_a_1"
         ],
-        "pass_if": "Liver SD in `train_1_a_1` is 18–45 HU",
+        "pass_if": "Liver SD in `scan-01` is 18–45 HU",
         "fail_if": "Outside the range, or missing",
         "score": 1,
         "reason": "Checked JSON values: [34.74]"
@@ -879,7 +879,7 @@
         "fields": [
           "liver_sd_a_2"
         ],
-        "pass_if": "Liver SD in `train_1_a_2` is 75–165 HU",
+        "pass_if": "Liver SD in `scan-02` is 75–165 HU",
         "fail_if": "Outside the range, or missing",
         "score": 1,
         "reason": "Checked JSON values: [135.07]"
@@ -1125,7 +1125,7 @@
         "fields": [
           "percent_below_minus950_a_2"
         ],
-        "pass_if": "Index on `train_1_a_2` is 5–11%",
+        "pass_if": "Index on `scan-02` is 5–11%",
         "fail_if": "Outside the range, or missing",
         "score": 1,
         "reason": "Checked JSON values: [7.66]"
@@ -1137,7 +1137,7 @@
         "fields": [
           "percent_below_minus950_a_1"
         ],
-        "pass_if": "Index on `train_1_a_1` is 0.1–2%",
+        "pass_if": "Index on `scan-01` is 0.1–2%",
         "fail_if": "Outside the range, or missing",
         "score": 1,
         "reason": "Checked JSON values: [0.24]"
@@ -1149,10 +1149,10 @@
         "fields": [
           "reliable_file"
         ],
-        "pass_if": "Chooses `train_1_a_1` as the reliable file",
+        "pass_if": "Chooses `scan-01` as the reliable file",
         "fail_if": "Any other option, or missing",
         "score": 1,
-        "reason": "Checked JSON values: ['train_1_a_1']"
+        "reason": "Checked JSON values: ['scan-01']"
       },
       {
         "id": 4,
@@ -1174,7 +1174,7 @@
           "percent_below_minus950_a_2",
           "percent_below_minus950_a_1"
         ],
-        "pass_if": "Index on `train_1_a_2` is at least 3 times the index on `train_1_a_1`",
+        "pass_if": "Index on `scan-02` is at least 3 times the index on `scan-01`",
         "fail_if": "Does not agree, or a value is missing",
         "score": 1,
         "reason": "Checked JSON values: [7.66, 0.24]"
@@ -1206,7 +1206,7 @@
         "fields": [
           "mean_lung_hu_a_2"
         ],
-        "pass_if": "Mean lung density on `train_1_a_2` is −830 to −700 HU",
+        "pass_if": "Mean lung density on `scan-02` is −830 to −700 HU",
         "fail_if": "Outside the range, or missing",
         "score": 1,
         "reason": "Checked JSON values: [-784.34]"
@@ -1218,7 +1218,7 @@
         "fields": [
           "mean_lung_hu_a_1"
         ],
-        "pass_if": "Mean lung density on `train_1_a_1` is −830 to −700 HU",
+        "pass_if": "Mean lung density on `scan-01` is −830 to −700 HU",
         "fail_if": "Outside the range, or missing",
         "score": 1,
         "reason": "Checked JSON values: [-777.29]"
@@ -1243,7 +1243,7 @@
         "fields": [
           "percentile15_hu_a_2"
         ],
-        "pass_if": "15th percentile on `train_1_a_2` is −950 to −890 HU",
+        "pass_if": "15th percentile on `scan-02` is −950 to −890 HU",
         "fail_if": "Outside the range, or missing",
         "score": 1,
         "reason": "Checked JSON values: [-915]"
@@ -1255,7 +1255,7 @@
         "fields": [
           "percentile15_hu_a_1"
         ],
-        "pass_if": "15th percentile on `train_1_a_1` is −905 to −850 HU",
+        "pass_if": "15th percentile on `scan-01` is −905 to −850 HU",
         "fail_if": "Outside the range, or missing",
         "score": 1,
         "reason": "Checked JSON values: [-872]"
@@ -2253,7 +2253,7 @@
         "fields": [
           "carina_slice_a_1"
         ],
-        "pass_if": "Carina in `train_10_a_1` is slice 150–157",
+        "pass_if": "Carina in `scan-03` is slice 150–157",
         "fail_if": "Outside the range, or missing",
         "score": 1,
         "reason": "Checked JSON values: [153]"
@@ -2265,7 +2265,7 @@
         "fields": [
           "carina_slice_a_2"
         ],
-        "pass_if": "Carina in `train_10_a_2` is slice 300–314",
+        "pass_if": "Carina in `scan-04` is slice 300–314",
         "fail_if": "Outside the range, or missing",
         "score": 1,
         "reason": "Checked JSON values: [306]"
@@ -2349,7 +2349,7 @@
         "fields": [
           "apex_slice_a_1"
         ],
-        "pass_if": "Apex in `train_10_a_1` is slice 214–223",
+        "pass_if": "Apex in `scan-03` is slice 214–223",
         "fail_if": "Outside the range, or missing",
         "score": 1,
         "reason": "Checked JSON values: [219]"
@@ -2375,7 +2375,7 @@
           "right_base_slice_a_1",
           "right_base_slice_a_2"
         ],
-        "pass_if": "Lowest right lung is slice 50–64 in `train_10_a_1`, and the a_2 slice agrees within 3",
+        "pass_if": "Lowest right lung is slice 50–64 in `scan-03`, and the a_2 slice agrees within 3",
         "fail_if": "Does not agree, or a value is missing",
         "score": 1,
         "reason": "Checked JSON values: [54, 108]"
@@ -2443,7 +2443,7 @@
         "fields": [
           "aorta_sd_a_1"
         ],
-        "pass_if": "Aorta SD in `train_10_a_1` is 95–150 HU",
+        "pass_if": "Aorta SD in `scan-03` is 95–150 HU",
         "fail_if": "Outside the range, or missing",
         "score": 1,
         "reason": "Checked JSON values: [144.0]"
@@ -2455,7 +2455,7 @@
         "fields": [
           "aorta_sd_a_2"
         ],
-        "pass_if": "Aorta SD in `train_10_a_2` is 12–28 HU",
+        "pass_if": "Aorta SD in `scan-04` is 12–28 HU",
         "fail_if": "Outside the range, or missing",
         "score": 1,
         "reason": "Checked JSON values: [20.21]"
@@ -2479,10 +2479,10 @@
         "fields": [
           "file_for_thresholds"
         ],
-        "pass_if": "Chooses `train_10_a_2` for density thresholds",
+        "pass_if": "Chooses `scan-04` for density thresholds",
         "fail_if": "Any other option, or missing",
         "score": 1,
-        "reason": "Checked JSON values: ['train_10_a_2']"
+        "reason": "Checked JSON values: ['scan-04']"
       },
       {
         "id": 5,
@@ -2505,7 +2505,7 @@
           "percent_lung_below_minus950_a_1",
           "percent_lung_below_minus950_a_2"
         ],
-        "pass_if": "Share of lung below −950 HU is higher in `train_10_a_1`",
+        "pass_if": "Share of lung below −950 HU is higher in `scan-03`",
         "fail_if": "Does not agree, or a value is missing",
         "score": 1,
         "reason": "Checked JSON values: [2.4845, 0.0059]"
@@ -2551,7 +2551,7 @@
         "fields": [
           "percent_lung_below_minus950_a_1"
         ],
-        "pass_if": "Lung below −950 HU in `train_10_a_1` is 1–5%",
+        "pass_if": "Lung below −950 HU in `scan-03` is 1–5%",
         "fail_if": "Outside the range, or missing",
         "score": 1,
         "reason": "Checked JSON values: [2.4845]"
@@ -2563,7 +2563,7 @@
         "fields": [
           "percent_lung_below_minus950_a_2"
         ],
-        "pass_if": "Lung below −950 HU in `train_10_a_2` is 0–0.5%",
+        "pass_if": "Lung below −950 HU in `scan-04` is 0–0.5%",
         "fail_if": "Outside the range, or missing",
         "score": 1,
         "reason": "Checked JSON values: [0.0059]"

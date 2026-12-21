@@ -10,6 +10,8 @@ This repository contains the rendered CT previews and supporting evidence shown 
 
 ## Image source
 
+The public report uses the aliases `scan-01` through `scan-04` for the four source reconstructions. The same aliases appear in the public copies of the task prompts, responses, and figure labels.
+
 The report's CT slice previews and annotated figures were generated from four chest CT reconstructions in the [CT-RATE dataset on Hugging Face](https://huggingface.co/datasets/ibrahimhamamci/CT-RATE), released by Ibrahim Ethem Hamamci and colleagues.
 
 The [CT-RATE dataset card and access terms](https://huggingface.co/datasets/ibrahimhamamci/CT-RATE) describe its research-use, redistribution, and confidentiality conditions.

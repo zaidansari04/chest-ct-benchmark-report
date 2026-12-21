@@ -1,7 +1,7 @@
 {
   "files": {
-    "train_10_a_1.nii.gz": {
-      "filename": "train_10_a_1.nii.gz",
+    "scan-03": {
+      "filename": "scan-03",
       "file_bytes": 295940188,
       "sha256": "3ff81d4233e68cfcf60cade8035a2eda4560e6adaa0084f38539cfa786a3e9f3",
       "dimensions": [
@@ -80,8 +80,8 @@
       "mean_hu_without_padding": -565.3897154602823,
       "sha256_verified": true
     },
-    "train_10_a_2.nii.gz": {
-      "filename": "train_10_a_2.nii.gz",
+    "scan-04": {
+      "filename": "scan-04",
       "file_bytes": 136063127,
       "sha256": "da29ff9353ed7eb341029ecb0d97fc7ed082f474c22fe44a6f99c3b4e50396ba",
       "dimensions": [
@@ -160,8 +160,8 @@
       "mean_hu_without_padding": -573.3024461919612,
       "sha256_verified": true
     },
-    "train_1_a_1.nii.gz": {
-      "filename": "train_1_a_1.nii.gz",
+    "scan-01": {
+      "filename": "scan-01",
       "file_bytes": 92812668,
       "sha256": "f6fd5aca180cd8aded8aaf46271c936bb0f0b8d8bb5f7074746833f0720122dd",
       "dimensions": [
@@ -240,8 +240,8 @@
       "mean_hu_without_padding": -524.6754821073454,
       "sha256_verified": true
     },
-    "train_1_a_2.nii.gz": {
-      "filename": "train_1_a_2.nii.gz",
+    "scan-02": {
+      "filename": "scan-02",
       "file_bytes": 106129287,
       "sha256": "0201a55f525e892aeb12703fb0a60e775e062f38c14a304f236fb1fad5adef83",
       "dimensions": [
@@ -323,69 +323,69 @@
   },
   "task_inputs": {
     "1": [
-      "train_1_a_1.nii.gz"
+      "scan-01"
     ],
     "2": [
-      "train_1_a_1.nii.gz"
+      "scan-01"
     ],
     "3": [
-      "train_1_a_1.nii.gz"
+      "scan-01"
     ],
     "4": [
-      "train_1_a_1.nii.gz"
+      "scan-01"
     ],
     "5": [
-      "train_1_a_1.nii.gz",
-      "train_1_a_2.nii.gz"
+      "scan-01",
+      "scan-02"
     ],
     "6": [
-      "train_1_a_2.nii.gz"
+      "scan-02"
     ],
     "7": [
-      "train_1_a_2.nii.gz",
-      "train_1_a_1.nii.gz"
+      "scan-02",
+      "scan-01"
     ],
     "8": [
-      "train_1_a_2.nii.gz"
+      "scan-02"
     ],
     "9": [
-      "train_1_a_2.nii.gz"
+      "scan-02"
     ],
     "10": [
-      "train_1_a_2.nii.gz"
+      "scan-02"
     ],
     "11": [
-      "train_10_a_1.nii.gz"
+      "scan-03"
     ],
     "12": [
-      "train_10_a_1.nii.gz"
+      "scan-03"
     ],
     "13": [
-      "train_10_a_1.nii.gz",
-      "train_10_a_2.nii.gz"
+      "scan-03",
+      "scan-04"
     ],
     "14": [
-      "train_10_a_1.nii.gz",
-      "train_10_a_2.nii.gz"
+      "scan-03",
+      "scan-04"
     ],
     "15": [
-      "train_10_a_1.nii.gz",
-      "train_10_a_2.nii.gz"
+      "scan-03",
+      "scan-04"
     ],
     "16": [
-      "train_10_a_2.nii.gz"
+      "scan-04"
     ],
     "17": [
-      "train_10_a_2.nii.gz"
+      "scan-04"
     ],
     "18": [
-      "train_10_a_2.nii.gz"
+      "scan-04"
     ],
     "19": [
-      "train_10_a_2.nii.gz"
+      "scan-04"
     ],
     "20": [
-      "train_10_a_2.nii.gz"
+      "scan-04"
     ]
   },
   "objective_checks": {
@@ -492,7 +492,7 @@
       "first_to_last_center_distance_mm": 354.0
     },
     "task_07_prior_pilot_mask": {
-      "mask_file": "runs/astra-max/task-09/train_1_a_2_lungs.nii.gz",
+      "mask_file": "runs/astra-max/task-09/scan-02_lungs.nii.gz",
       "mask_sha256": "244839322829b2da1446df842eb30312de9c8450d4ca9653b18aba43339b1cbf",
       "metrics": {
         "a_1": {

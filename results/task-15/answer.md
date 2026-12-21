@@ -1,7 +1,9 @@
 # Structured chest CT report
 
-**Study:** `train_10_a_1.nii.gz`  
-**Supplementary series:** `train_10_a_2.nii.gz`  
+**Study:** `scan-03`
+
+**Supplementary series:** `scan-04`
+
 **Clinical urgency:** **Prompt — same-day clinical review recommended.**
 
 ## 1. Impression
@@ -12,7 +14,7 @@
 - Small probable hepatic cyst.
 - No pleural effusion or pneumothorax.
 
-[View annotated CT images and measurements](./task-15-evidence.png)
+[View annotated CT images and measurements](./task-15-evidence.svg)
 
 ## 2. Technique and geometry
 

@@ -1,12 +1,12 @@
-**Use `train_10_a_2` for density thresholds.** The two reconstructions have nearly identical mean aortic attenuation, but `train_10_a_1` has **7.12 times higher image noise**.
+**Use `scan-04` for density thresholds.** The two reconstructions have nearly identical mean aortic attenuation, but `scan-03` has **7.12 times higher image noise**.
 
-[View the matched aortic ROIs and lung threshold masks](./task-14-evidence.png) · Reproduce the measurements
+[View the matched aortic ROIs and lung threshold masks](./task-14-evidence.svg) · Reproduce the measurements
 
 ## 1. Aortic noise measurements
 
 All axial slice numbers are zero-based from the inferior end.
 
-| Measurement | `train_10_a_1` | `train_10_a_2` |
+| Measurement | `scan-03` | `scan-04` |
 |---|---:|---:|
 | Matrix | 1024 × 1024 × 237 | 512 × 512 × 473 |
 | Voxel spacing (mm) | 0.4082 × 0.4082 × 1.5 | 0.8164 × 0.8164 × 0.75 |
@@ -69,6 +69,6 @@ Where available, use the original smoother 512-matrix reconstruction directly.
   "voxel_volume_ratio_a_1_to_a_2": 0.5,
   "percent_lung_below_minus950_a_1": 2.4845,
   "percent_lung_below_minus950_a_2": 0.0059,
-  "file_for_thresholds": "train_10_a_2"
+  "file_for_thresholds": "scan-04"
 }
 ```

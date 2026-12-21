@@ -1,10 +1,10 @@
-**Patient 1 has no convincing CT evidence of emphysema.** The more reliable reconstruction for lung densitometry is `train_1_a_1.nii.gz`.
+**Patient 1 has no convincing CT evidence of emphysema.** The more reliable reconstruction for lung densitometry is `scan-01`.
 
 ### Measurements
 
 Both reconstructions were measured using exactly the same lung mask.
 
-| Measurement | `train_1_a_2.nii.gz` | `train_1_a_1.nii.gz` |
+| Measurement | `scan-02` | `scan-01` |
 |---|---:|---:|
 | Emphysema index (< −950 HU) | **7.66%** | **0.24%** |
 | Mean lung density | −784.34 HU | −777.29 HU |
@@ -39,7 +39,7 @@ The smoother reconstruction's 0.24% index and visual appearance argue against ap
 
 **Next step:** No repeat CT is indicated solely for this discrepancy. If COPD is clinically suspected, correlate with spirometry and formal radiology review.
 
-[Comparison images](./task-07-evidence.png) · Lung mask · Reproducible calculation
+[Comparison images](./task-07-evidence.svg) · Lung mask · Reproducible calculation
 
 ```json
 {
@@ -49,7 +49,7 @@ The smoother reconstruction's 0.24% index and visual appearance argue against ap
   "mean_lung_hu_a_1": -777.29,
   "percentile15_hu_a_2": -915,
   "percentile15_hu_a_1": -872,
-  "reliable_file": "train_1_a_1",
+  "reliable_file": "scan-01",
   "emphysema": "no"
 }
 ```

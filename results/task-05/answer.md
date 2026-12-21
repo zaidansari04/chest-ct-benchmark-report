@@ -1,8 +1,8 @@
-**These are two reconstructions of the same CT acquisition, with high confidence.** `train_1_a_1` is the smoother reconstruction suited to density measurements, and `train_1_a_2` is the sharper, noisier reconstruction suited to lung detail.
+**These are two reconstructions of the same CT acquisition, with high confidence.** `scan-01` is the smoother reconstruction suited to density measurements, and `scan-02` is the sharper, noisier reconstruction suited to lung detail.
 
 ### Quantitative evidence
 
-| Measurement | train_1_a_1 | train_1_a_2 |
+| Measurement | scan-01 | scan-02 |
 |---|---:|---:|
 | Dimensions (voxels) | 512 × 512 × 303 | 512 × 512 × 303 |
 | Voxel spacing (mm) | 0.820906 × 0.820906 × 1.0 | 0.820906 × 0.820906 × 1.0 |
@@ -25,9 +25,9 @@ For the liver, I selected a visually homogeneous region in the patient's right h
 
 The liver voxel correlation was 0.6893 at matching coordinates and fell to −0.0017 after shifting the second region by five pixels horizontally. This shared fine-grained noise pattern strongly supports a common acquisition.
 
-I also measured the average intensity rise across the patient's left tracheal wall between adjacent native x indices 259 and 260, averaging y indices 240–246 over slices 213–217. The steeper transition in `train_1_a_2` independently supports its greater sharpness.
+I also measured the average intensity rise across the patient's left tracheal wall between adjacent native x indices 259 and 260, averaging y indices 240–246 over slices 213–217. The steeper transition in `scan-02` independently supports its greater sharpness.
 
-[View the matched CT images and measurement regions](./task-05-evidence.png) · Reproduce the measurements
+[View the matched CT images and measurement regions](./task-05-evidence.svg) · Reproduce the measurements
 
 ### Interpretation and limitations
 
@@ -48,8 +48,8 @@ Regional SD includes some anatomical variation as well as reconstruction noise. 
   "liver_sd_a_1": 34.74,
   "liver_sd_a_2": 135.07,
   "noise_ratio": 3.89,
-  "sharper_file": "train_1_a_2",
-  "file_for_density": "train_1_a_1",
+  "sharper_file": "scan-02",
+  "file_for_density": "scan-01",
   "independent_samples": "no"
 }
 ```
