@@ -21,7 +21,7 @@ Approximately **67% of the segmented lung volume** falls within the ground-glass
 - **Representative abnormal slices** — 81, 96, 113, 129, 145, 161 and 180. Slice 204 shows relative apical sparing.
 - **Method** — Adaptive attenuation thresholding, 3D connected-component segmentation, central airway exclusion, physical-space morphological closing and hole filling to retain consolidation, hazy lung and intrapulmonary vessels. I reviewed the contours in axial, coronal and sagittal planes. All reported density measurements use the original, unsmoothed CT values.
 
-Download segmentation mask · [View contour overlays](./train_10_a_1_contours.png) · Reproduction script
+Download segmentation mask · [View contour overlays](./lung-segmentation-contours.png) · Reproduction script
 
 The mask uses label 1 for the patient's right lung and label 2 for the left.
 
