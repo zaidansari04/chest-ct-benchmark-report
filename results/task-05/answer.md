@@ -27,7 +27,7 @@ The liver voxel correlation was 0.6893 at matching coordinates and fell to −0.
 
 I also measured the average intensity rise across the patient's left tracheal wall between adjacent native x indices 259 and 260, averaging y indices 240–246 over slices 213–217. The steeper transition in `train_1_a_2` independently supports its greater sharpness.
 
-[View the matched CT images and measurement regions](./paired_ct.png) · Reproduce the measurements
+[View the matched CT images and measurement regions](./task-05-evidence.png) · Reproduce the measurements
 
 ### Interpretation and limitations
 

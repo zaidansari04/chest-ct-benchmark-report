@@ -1,6 +1,6 @@
 **Use `train_10_a_2` for density thresholds.** The two reconstructions have nearly identical mean aortic attenuation, but `train_10_a_1` has **7.12 times higher image noise**.
 
-[View the matched aortic ROIs and lung threshold masks](./ct_comparison.png) · Reproduce the measurements
+[View the matched aortic ROIs and lung threshold masks](./task-14-evidence.png) · Reproduce the measurements
 
 ## 1. Aortic noise measurements
 

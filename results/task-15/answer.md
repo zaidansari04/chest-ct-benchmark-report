@@ -12,7 +12,7 @@
 - Small probable hepatic cyst.
 - No pleural effusion or pneumothorax.
 
-[View annotated CT images and measurements](./chest-overview-key-images.png)
+[View annotated CT images and measurements](./task-15-evidence.png)
 
 ## 2. Technique and geometry
 

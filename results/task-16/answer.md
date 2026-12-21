@@ -11,7 +11,7 @@
 | Main pulmonary artery 6 mm lower | 290 | 35.3 mm |
 | Pulmonary artery / aorta ratio | 298 | 0.91 |
 
-[View annotated measurements and lung windows](./pulmonary_artery_measurements.png)
+[View annotated measurements and lung windows](./task-16-evidence.png)
 
 **Method.** Voxel spacing is 0.8164 × 0.8164 × 0.75 mm. Slices are numbered from zero inferiorly. I measured outer-wall to outer-wall diameters on axial mediastinal windows, perpendicular to the pulmonary trunk's long axis, checking adjacent slices and multiplanar views. Estimated measurement uncertainty is approximately ±1–2 mm.
 

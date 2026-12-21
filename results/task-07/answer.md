@@ -39,7 +39,7 @@ The smoother reconstruction's 0.24% index and visual appearance argue against ap
 
 **Next step:** No repeat CT is indicated solely for this discrepancy. If COPD is clinically suspected, correlate with spirometry and formal radiology review.
 
-[Comparison images](./comparison.png) · Lung mask · Reproducible calculation
+[Comparison images](./task-07-evidence.png) · Lung mask · Reproducible calculation
 
 ```json
 {

@@ -50,7 +50,7 @@ There is also a conspicuous linear opacity in the left lingular region around sl
 
 - Both lung masks — NIfTI
 - Six-zone segmentation — NIfTI
-- [Visual segmentation review](./review.png)
+- [Visual segmentation review](./task-08-evidence.png)
 - Reproducible measurement script
 
 ```json

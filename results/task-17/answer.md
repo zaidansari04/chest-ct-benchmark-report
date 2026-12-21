@@ -15,7 +15,7 @@ Axial slices are numbered from zero inferiorly, using the patient's right and le
 | 7 | Probable LAD | 272–274 | 1.50 | 200 |
 | **Total** | | **244–282** | **173.46** | **531** |
 
-[View annotated CT slices](./coronary_calcium.png) · [Measurement CSV](./coronary_calcium.csv) · Segmentation mask
+[View annotated CT slices](./task-17-evidence.png) · [Measurement CSV](./coronary_calcium.csv) · Segmentation mask
 
 ### Method
 

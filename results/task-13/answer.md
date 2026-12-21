@@ -38,7 +38,7 @@ Partial-volume effects and reconstruction noise introduce approximately one slic
 
 No further registration adjustment appears necessary for these measurements.
 
-Registered NIfTI volume · [Annotated landmark images](./landmark_views.png) · Registration script · Landmark verification script
+Registered NIfTI volume · [Annotated landmark images](./task-13-evidence.png) · Registration script · Landmark verification script
 
 ```json
 {

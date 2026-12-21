@@ -37,7 +37,7 @@ Subcutaneous and visceral fat have overlapping HU distributions. Their distincti
 
 **Limitations.** Image noise, partial-volume effects and ROI placement introduce uncertainty. Varying the body threshold from −400 to −250 HU produced body areas of 774.5–780.7 cm² and fat fractions of 49.3–49.7%. These measurements describe one axial cross-section and cannot establish whole-body fat percentage.
 
-[View annotated measurements and segmentation](./measurements.png) · Reproducible measurement script
+[View annotated measurements and segmentation](./task-19-evidence.png) · Reproducible measurement script
 
 ```json
 {

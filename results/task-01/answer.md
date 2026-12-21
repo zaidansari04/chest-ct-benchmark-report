@@ -14,7 +14,7 @@ I selected **axial slice 168**, counting from 0 inferiorly, where both pulmonary
 - **Ascending ÷ descending aorta** = 1.47
 - **Aortic blood attenuation** = 48.5 HU, consistent with unenhanced blood. No appreciable intravenous contrast enhancement is present.
 
-[View the annotated measurements and blood sampling region](./great-vessels.png)
+[View the annotated measurements and blood sampling region](./task-01-evidence.png)
 
 ### Method and reference values
 

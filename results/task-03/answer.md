@@ -22,7 +22,7 @@ I measured the following values directly from `train_1_a_1.nii.gz`. All densitie
 
 The ranges show variation between regional five-slice averages, with adjacent individual slices used for the vertebral check. They are descriptive measures of uncertainty.
 
-[Annotated measurement map](./roi_map.png) · [Per-slice measurements and coordinates](./roi_measurements.csv)
+[Annotated measurement map](./task-03-evidence.png) · [Per-slice measurements and coordinates](./roi_measurements.csv)
 
 ## Interpretation
 

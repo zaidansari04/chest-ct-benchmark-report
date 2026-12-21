@@ -2,7 +2,7 @@
 
 **The dominant abnormality is right lower lobe bronchiectasis**, with bronchial wall thickening and associated small-airway inflammatory changes. There are additional bands of atelectasis or scarring, most conspicuous in the lingula.
 
-[View the annotated CT slices and measurements](./key-slices.png)
+[View the annotated CT slices and measurements](./task-09-evidence.png)
 
 ### Abnormalities
 
